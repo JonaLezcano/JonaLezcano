@@ -1,0 +1,162 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><title>Trebelno · Informe Agenda 2027</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap');
+@page { size: A4; margin: 14mm 14mm 16mm 14mm; }
+:root { --ink:#231518; --ink2:#5b4a4d; --muted:#8c6f72; --line:#ead6d8; --bordo:#7a0f1c; --rojo:#c4161c; --rosa:#f8e6e8; --panel:#fdf8f8; --ok:#2f6b4f; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Inter, sans-serif; color: var(--ink); font-size: 9.3pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; background:#fff; }
+.page { page-break-after: always; } .page:last-child { page-break-after: auto; }
+.cover { border-top: 6px solid var(--bordo); padding-top: 8mm; }
+.eyebrow { font-size: 7.4pt; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0; }
+h1 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 28pt; line-height: 1.05; margin: 3mm 0 2mm; color: var(--bordo); }
+.period { color: var(--ink2); margin: 0 0 5mm; }
+.lead { font-size: 12pt; line-height: 1.45; max-width: 160mm; margin: 0 0 6mm; }
+.lead b { color: var(--bordo); }
+.bad { color: var(--rojo); font-weight: 600; }
+.kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; margin-bottom: 7mm; }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 3.5mm; }
+.kpi h3 { font-size: 7.2pt; font-weight: 600; color: var(--muted); margin: 0; letter-spacing: .04em; text-transform: uppercase; }
+.kpi .v { font-family: Fraunces, Georgia, serif; font-size: 18pt; margin: 2mm 0 1mm; color: var(--ink); font-variant-numeric: tabular-nums; }
+.kpi p { margin: 0; font-size: 7.6pt; color: var(--ink2); }
+h2 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 14pt; color: var(--bordo); margin: 0 0 1mm; }
+.sub { color: var(--ink2); margin: 0 0 3mm; font-size: 8.6pt; }
+section { margin-bottom: 7mm; break-inside: avoid; }
+.charts { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 3.5mm; }
+.card h3 { font-size: 8.4pt; font-weight: 600; margin: 0 0 1.5mm; }
+.legend { font-size: 7.4pt; color: var(--ink2); margin-top: 1mm; display: flex; gap: 4mm; }
+.sw { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+svg .grid { stroke: #f0e4e5; stroke-width: 1; } svg .ax { fill: #7d6a6d; font-size: 9px; font-family: Inter, sans-serif; }
+svg .lbl { fill: var(--ink); font-size: 9px; font-family: Inter, sans-serif; font-weight: 600; }
+svg .bar-a { fill: #d9c3c6; } svg .bar-b { fill: var(--bordo); } svg .ref { stroke: #b09a9d; stroke-width: 1; }
+svg .refline { stroke: #cdb7ba; stroke-width: 2; } svg .line { stroke: var(--bordo); stroke-width: 2; }
+svg .dot { fill: var(--bordo); stroke: #fff; stroke-width: 1.5; } svg .dot-bad { fill: var(--rojo); stroke: #fff; stroke-width: 1.5; }
+table { width: 100%; border-collapse: collapse; font-size: 8.4pt; }
+th { text-align: left; font-size: 7.2pt; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; border-bottom: 1.5px solid var(--bordo); padding: 1.6mm 2mm; vertical-align: bottom; }
+td { padding: 1.6mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li { display: grid; grid-template-columns: 24mm 1fr; gap: 4mm; padding: 2.5mm 0; border-top: 1px solid var(--line); break-inside: avoid; }
+.timeline li:first-child { border-top: 0; }
+.date { font-weight: 600; color: var(--bordo); font-variant-numeric: tabular-nums; }
+.timeline h3 { font-size: 9.4pt; margin: 0 0 1mm; } .timeline p { margin: 0; color: var(--ink2); }
+.tag { font-size: 7pt; border: 1px solid var(--rojo); color: var(--rojo); border-radius: 99px; padding: 0 2mm; margin-left: 2mm; font-weight: 600; }
+.findings { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.find { background: var(--panel); border-left: 3px solid var(--bordo); padding: 3mm 3.5mm; border-radius: 0 4px 4px 0; }
+.find h3 { font-size: 9pt; margin: 0 0 1mm; } .find p { margin: 0; color: var(--ink2); } .find b { color: var(--ink); }
+ol.steps { margin: 0; padding-left: 5mm; } ol.steps li { margin-bottom: 2.5mm; } ol.steps strong { color: var(--bordo); }
+.cmpnote { display:grid; grid-template-columns: repeat(3,1fr); gap:3mm; margin-top:4mm; }
+.cmpnote .kpi .v { font-size: 15pt; }
+.ask { background: var(--rosa); border-radius: 4px; padding: 3.5mm 4mm; } .ask ul { margin: 0; padding-left: 5mm; } .ask li { margin-bottom: 1mm; }
+dl { display: grid; grid-template-columns: 38mm 1fr; gap: 1.5mm 4mm; margin: 0; font-size: 8.2pt; } dt { font-weight: 600; } dd { margin: 0; color: var(--ink2); }
+</style></head><body>
+<div class="page cover">
+  <p class="eyebrow">Trebelno Recepciones · Meta Ads · Informe de campaña</p>
+  <h1>Agenda 2027: primeros 10 días</h1>
+  <p class="period">Del 20 al 30 de noviembre de 2026 · Campaña de mensajes a WhatsApp · Zona Burzaco (16 km)</p>
+  <p class="lead">En 10 días la campaña generó <b>164</b> conversaciones por WhatsApp a <b>$1.073</b> cada una, <span class="bad">33% más caro</span> que el promedio de la campaña anterior ($806 por conversación). La gente responde igual que en octubre; lo que subió es lo que cobra Meta por mostrar los anuncios. Los anuncios con la oferta económica siguen siendo los que mejor funcionan.</p>
+  <div class="kpis">
+    <div class="kpi"><h3>Conversaciones</h3><div class="v">164</div><p>Escribieron al WhatsApp desde un anuncio</p></div>
+    <div class="kpi"><h3>Costo por conversación</h3><div class="v">$1.073</div><p>Campaña anterior: $806</p></div>
+    <div class="kpi"><h3>Inversión</h3><div class="v">$175.892</div><p>Pesos argentinos</p></div>
+    <div class="kpi"><h3>Personas alcanzadas</h3><div class="v">19.996</div><p>2,1 vistas por persona</p></div>
+    <div class="kpi"><h3>CTR</h3><div class="v">2,70%</div><p>Clics sobre impresiones</p></div>
+  </div>
+  <section>
+    <h2>Cómo evolucionó día a día</h2>
+    <p class="sub">La línea punteada marca el ajuste del 23/11. El 30/11 es un día parcial: incluye solo la mañana.</p>
+    <div class="charts">
+      <div class="card"><h3>Conversaciones por día</h3><svg viewBox="0 0 520 220" width="100%" role="img" aria-label="Conversaciones por día"><line x1="30" x2="510" y1="194.0" y2="194.0" class="grid"/><text x="24" y="198.0" class="ax" text-anchor="end">0</text><line x1="30" x2="510" y1="136.0" y2="136.0" class="grid"/><text x="24" y="140.0" class="ax" text-anchor="end">10</text><line x1="30" x2="510" y1="78.0" y2="78.0" class="grid"/><text x="24" y="82.0" class="ax" text-anchor="end">20</text><line x1="30" x2="510" y1="20.0" y2="20.0" class="grid"/><text x="24" y="24.0" class="ax" text-anchor="end">30</text><rect x="37.4" y="118.6" width="28.8" height="75.4" rx="2" class="bar-a"/><text x="51.8" y="114.6" class="lbl" text-anchor="middle">13</text><text x="51.8" y="212" class="ax" text-anchor="middle">20/11</text><rect x="81.1" y="141.8" width="28.8" height="52.2" rx="2" class="bar-a"/><text x="95.5" y="137.8" class="lbl" text-anchor="middle">9</text><text x="95.5" y="212" class="ax" text-anchor="middle">21/11</text><rect x="124.7" y="83.8" width="28.8" height="110.2" rx="2" class="bar-a"/><text x="139.1" y="79.8" class="lbl" text-anchor="middle">19</text><text x="139.1" y="212" class="ax" text-anchor="middle">22/11</text><rect x="168.3" y="49.0" width="28.8" height="145.0" rx="2" class="bar-a"/><text x="182.7" y="45.0" class="lbl" text-anchor="middle">25</text><text x="182.7" y="212" class="ax" text-anchor="middle">23/11</text><rect x="212.0" y="72.2" width="28.8" height="121.8" rx="2" class="bar-b"/><text x="226.4" y="68.2" class="lbl" text-anchor="middle">21</text><text x="226.4" y="212" class="ax" text-anchor="middle">24/11</text><rect x="255.6" y="60.6" width="28.8" height="133.4" rx="2" class="bar-b"/><text x="270.0" y="56.6" class="lbl" text-anchor="middle">23</text><text x="270.0" y="212" class="ax" text-anchor="middle">25/11</text><rect x="299.2" y="130.2" width="28.8" height="63.8" rx="2" class="bar-b"/><text x="313.6" y="126.2" class="lbl" text-anchor="middle">11</text><text x="313.6" y="212" class="ax" text-anchor="middle">26/11</text><rect x="342.9" y="124.4" width="28.8" height="69.6" rx="2" class="bar-b"/><text x="357.3" y="120.4" class="lbl" text-anchor="middle">12</text><text x="357.3" y="212" class="ax" text-anchor="middle">27/11</text><rect x="386.5" y="130.2" width="28.8" height="63.8" rx="2" class="bar-b"/><text x="400.9" y="126.2" class="lbl" text-anchor="middle">11</text><text x="400.9" y="212" class="ax" text-anchor="middle">28/11</text><rect x="430.1" y="107.0" width="28.8" height="87.0" rx="2" class="bar-b"/><text x="444.5" y="103.0" class="lbl" text-anchor="middle">15</text><text x="444.5" y="212" class="ax" text-anchor="middle">29/11</text><rect x="473.8" y="165.0" width="28.8" height="29.0" rx="2" class="bar-b"/><text x="488.2" y="161.0" class="lbl" text-anchor="middle">5</text><text x="488.2" y="212" class="ax" text-anchor="middle">30/11</text><line x1="204.5" x2="204.5" y1="14" y2="194" class="ref" stroke-dasharray="4 3"/><text x="208.5" y="20" class="ax">Ajuste 23/11</text></svg>
+        <div class="legend"><span><i class="sw" style="background:#d9c3c6"></i>Lanzamiento con 6 anuncios</span><span><i class="sw" style="background:#7a0f1c"></i>Después del ajuste</span></div></div>
+      <div class="card"><h3>Costo por conversación por día</h3><svg viewBox="0 0 520 220" width="100%" role="img" aria-label="Costo por conversación por día"><line x1="52" x2="510" y1="194.0" y2="194.0" class="grid"/><text x="46" y="198.0" class="ax" text-anchor="end">$0</text><line x1="52" x2="510" y1="159.2" y2="159.2" class="grid"/><text x="46" y="163.2" class="ax" text-anchor="end">$500</text><line x1="52" x2="510" y1="124.4" y2="124.4" class="grid"/><text x="46" y="128.4" class="ax" text-anchor="end">$1.000</text><line x1="52" x2="510" y1="89.6" y2="89.6" class="grid"/><text x="46" y="93.6" class="ax" text-anchor="end">$1.500</text><line x1="52" x2="510" y1="54.8" y2="54.8" class="grid"/><text x="46" y="58.8" class="ax" text-anchor="end">$2.000</text><line x1="52" x2="510" y1="20.0" y2="20.0" class="grid"/><text x="46" y="24.0" class="ax" text-anchor="end">$2.500</text><line x1="52" x2="510" y1="137.9" y2="137.9" class="refline"/><text x="510" y="151.9" class="ax" text-anchor="end">Campaña anterior $806</text><polyline fill="none" class="line" points="72.8,128.9 114.5,49.8 156.1,120.1 197.7,131.2 239.4,119.7 281.0,143.0 322.6,145.8 364.3,108.6 405.9,94.7 447.5,91.7 489.2,152.2"/><circle cx="72.8" cy="128.9" r="4" class="dot-bad"/><text x="72.8" y="212" class="ax" text-anchor="middle">20/11</text><circle cx="114.5" cy="49.8" r="4" class="dot-bad"/><text x="114.5" y="212" class="ax" text-anchor="middle">21/11</text><circle cx="156.1" cy="120.1" r="4" class="dot-bad"/><text x="156.1" y="212" class="ax" text-anchor="middle">22/11</text><circle cx="197.7" cy="131.2" r="4" class="dot-bad"/><text x="197.7" y="212" class="ax" text-anchor="middle">23/11</text><circle cx="239.4" cy="119.7" r="4" class="dot-bad"/><text x="239.4" y="212" class="ax" text-anchor="middle">24/11</text><circle cx="281.0" cy="143.0" r="4" class="dot"/><text x="281.0" y="212" class="ax" text-anchor="middle">25/11</text><circle cx="322.6" cy="145.8" r="4" class="dot"/><text x="322.6" y="212" class="ax" text-anchor="middle">26/11</text><circle cx="364.3" cy="108.6" r="4" class="dot-bad"/><text x="364.3" y="212" class="ax" text-anchor="middle">27/11</text><circle cx="405.9" cy="94.7" r="4" class="dot-bad"/><text x="405.9" y="212" class="ax" text-anchor="middle">28/11</text><circle cx="447.5" cy="91.7" r="4" class="dot-bad"/><text x="447.5" y="212" class="ax" text-anchor="middle">29/11</text><circle cx="489.2" cy="152.2" r="4" class="dot"/><text x="489.2" y="212" class="ax" text-anchor="middle">30/11</text><line x1="218.5" x2="218.5" y1="14" y2="194" class="ref" stroke-dasharray="4 3"/><text x="222.5" y="20" class="ax">Ajuste 23/11</text></svg>
+        <div class="legend"><span><i class="sw" style="background:#c4161c"></i>Por encima de la campaña anterior</span></div></div>
+    </div>
+  </section>
+  <section>
+    <h2>Resultado de cada etapa</h2>
+    <p class="sub">Gancho: porcentaje de personas que vieron al menos 3 segundos del video.</p>
+    <table><thead><tr><th class="">Etapa</th><th class="n">Inversión</th><th class="n">Conversaciones</th><th class="n">Costo por conversación</th><th class="n">CTR</th><th class="n">Gancho</th></tr></thead><tbody><tr><td class="">Lanzamiento con 6 anuncios (20 al 23/11)</td><td class="n">$73.540</td><td class="n">66</td><td class="n">$1.114</td><td class="n">2,59%</td><td class="n">16,0%</td></tr><tr><td class="">Después del ajuste (24 al 26/11)</td><td class="n">$46.882</td><td class="n">55</td><td class="n">$852</td><td class="n">3,16%</td><td class="n">19,7%</td></tr><tr><td class="">Viernes a lunes (27 al 30/11)</td><td class="n">$55.469</td><td class="n">43</td><td class="n">$1.290</td><td class="n">2,49%</td><td class="n">18,9%</td></tr></tbody></table>
+  </section>
+</div>
+
+<div class="page">
+  <section>
+    <h2>Comparación con la campaña anterior</h2>
+    <p class="sub">Campaña anterior: "XV WhatsApp · Mensajes · Oct 22". Comparamos el mismo tramo, los primeros 10 días de cada una.</p>
+    <table><thead><tr><th class="">Métrica</th><th class="n">Campaña anterior · 22 al 31/10</th><th class="n">Agenda 2027 · 20 al 30/11</th><th class="n">Variación</th></tr></thead><tbody><tr><td class="">Inversión</td><td class="n">$187.339</td><td class="n">$175.892</td><td class="n">-6%</td></tr><tr><td class="">Conversaciones</td><td class="n">269</td><td class="n">164</td><td class="n">-39%</td></tr><tr><td class="">Costo por conversación</td><td class="n">$696</td><td class="n">$1.073</td><td class="n">+54%</td></tr><tr><td class="">CPM (costo por mil impresiones)</td><td class="n">$2.925</td><td class="n">$4.131</td><td class="n">+41%</td></tr><tr><td class="">CTR</td><td class="n">2,98%</td><td class="n">2,70%</td><td class="n">-0,3 pts</td></tr><tr><td class="">Clics que terminan en conversación</td><td class="n">14,1%</td><td class="n">14,2%</td><td class="n">≈ igual</td></tr><tr><td class="">Gancho (3 s)</td><td class="n">18,9%</td><td class="n">17,9%</td><td class="n">-1,0 pts</td></tr><tr><td class="">Personas alcanzadas</td><td class="n">27.536</td><td class="n">19.996</td><td class="n">-27%</td></tr></tbody></table>
+    <div class="findings" style="margin-top:4mm;grid-template-columns:repeat(3,1fr)">
+      <div class="find"><h3>Los anuncios convierten igual</h3><p>En las dos campañas, de cada 100 clics alrededor de <b>14</b> terminan en una conversación, y el CTR es parecido. La gente responde a la oferta igual que en octubre.</p></div>
+      <div class="find"><h3>Lo que cambió es el precio de mostrar los anuncios</h3><p>Meta cobra <b>+41%</b> más por cada mil impresiones que en octubre. Es la razón principal de la suba del costo por conversación; suele pasar a fin de año, cuando compiten más anunciantes.</p></div>
+      <div class="find"><h3>La anterior también se encareció</h3><p>En su tramo final (noviembre) la campaña anterior pagó <b>$1.206</b> por conversación. Hoy estamos en <b>$1.073</b>, un 11% menos. En total hizo 343 conversaciones a $806.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Qué hicimos</h2>
+    <p class="sub">Los cambios en la campaña, en orden.</p>
+    <ol class="timeline">
+      <li><span class="date">19/11</span><div><h3>Preparación</h3><p>Subimos los 5 videos nuevos a la cuenta, armamos los textos de cada anuncio y un mensaje automático de WhatsApp que pide fecha y cantidad de invitados.</p></div></li>
+      <li><span class="date">20/11</span><div><h3>Lanzamiento</h3><p>Dos grupos de anuncios para el mismo público. Uno con la oferta económica (cuotas, precio congelado, todo incluido y testimonios), con ARS 13.000 por día. El otro con dos ideas nuevas (visita al salón y empatía), con ARS 7.000 por día. Sumamos como control el anuncio que ganó la prueba de octubre.</p></div></li>
+      <li><span class="date">23/11</span><div><h3>Ajuste <span class="tag">Optimización</span></h3><p>Pausamos las dos ideas nuevas porque cada conversación costaba cerca del doble. Pasamos ese presupuesto al grupo de la oferta económica (de ARS 13.000 a 16.000 por día). Sacamos los Estados de WhatsApp, Threads y Audience Network, que Meta había sumado solo y rendían poco, y dejamos los anuncios en Facebook e Instagram.</p></div></li>
+      <li><span class="date">24 al 30/11</span><div><h3>Sin cambios</h3><p>Dejamos la campaña quieta para que Meta termine de aprender con la nueva configuración. Cada cambio grande reinicia ese aprendizaje.</p></div></li>
+    </ol>
+  </section>
+</div>
+
+<div class="page">
+  <section>
+    <h2>Lo que aprendimos</h2>
+    <div class="findings">
+      <div class="find"><h3>La oferta económica vende</h3><p>El anuncio de precio congelado y 24 cuotas fijas, ganador de la campaña anterior, generó <b>111</b> de las 164 conversaciones. Sigue siendo la base de la campaña.</p></div>
+      <div class="find"><h3>Los Estados de WhatsApp no rendían</h3><p>Entre el 20 y el 23/11 se llevaron <b>$18.134</b> a <b>$1.649</b> por conversación. Desde el ajuste ese presupuesto va a Facebook e Instagram.</p></div>
+      <div class="find"><h3>El ajuste bajó el costo, y el fin de semana lo subió</h3><p>Del 24 al 26/11 cada conversación costó <b>$852</b>. Del 27 al 30/11 subió a <b>$1.290</b>, con los mismos anuncios.</p></div>
+      <div class="find"><h3>Escriben sobre todo mamás de 35 a 44 años</h3><p>Es el grupo que más conversaciones trajo: <b>50</b>. Los hombres escriben menos, pero a un costo menor: <b>$850</b> por conversación.</p></div>
+    </div>
+  </section>
+  <section>
+    <h2>Resultados por anuncio</h2>
+    <p class="sub">Las dos últimas columnas muestran solo el período después del ajuste (24 al 30/11).</p>
+    <table><thead><tr><th class="">Anuncio</th><th class="">Estado</th><th class="n">Inversión total</th><th class="n">Conv.</th><th class="n">Costo por conv.</th><th class="n">Conv. desde 24/11</th><th class="n">Costo desde 24/11</th></tr></thead><tbody><tr><td class="">Precio congelado (ganador de la prueba)</td><td class="">Activo</td><td class="n">$108.448</td><td class="n">111</td><td class="n">$977</td><td class="n">75</td><td class="n">$1.012</td></tr><tr><td class="">Todo incluido</td><td class="">Activo</td><td class="n">$24.657</td><td class="n">25</td><td class="n">$986</td><td class="n">12</td><td class="n">$968</td></tr><tr><td class="">Cuotas fijas</td><td class="">Activo</td><td class="n">$16.728</td><td class="n">13</td><td class="n">$1.287</td><td class="n">10</td><td class="n">$1.417</td></tr><tr><td class="">Visita al salón</td><td class="">Pausado el 23/11</td><td class="n">$11.675</td><td class="n">7</td><td class="n">$1.668</td><td class="n">0</td><td class="n">—</td></tr><tr><td class="">Empatía</td><td class="">Pausado el 23/11</td><td class="n">$11.204</td><td class="n">6</td><td class="n">$1.867</td><td class="n">0</td><td class="n">—</td></tr><tr><td class="">Testimonios</td><td class="">Activo</td><td class="n">$3.180</td><td class="n">2</td><td class="n">$1.590</td><td class="n">1</td><td class="n">$652</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Dónde se mostraron los anuncios</h2>
+    <p class="sub">Antes y después de sacar los Estados de WhatsApp. "Otras" agrupa buscador, marketplace y video in-stream.</p>
+    <table><thead><tr><th class="">Ubicación</th><th class="n">Inversión 20–23/11</th><th class="n">Costo por conv. 20–23/11</th><th class="n">Inversión 24–30/11</th><th class="n">Costo por conv. 24–30/11</th></tr></thead><tbody><tr><td class="">Reels de Facebook</td><td class="n">$15.443</td><td class="n">$1.103</td><td class="n">$37.947</td><td class="n">$903</td></tr><tr><td class="">Feed de Facebook</td><td class="n">$12.883</td><td class="n">$716</td><td class="n">$24.562</td><td class="n">$1.068</td></tr><tr><td class="">Feed de Instagram</td><td class="n">$14.244</td><td class="n">$1.295</td><td class="n">$19.709</td><td class="n">$1.037</td></tr><tr><td class="">Reels de Instagram</td><td class="n">$6.477</td><td class="n">$810</td><td class="n">$10.378</td><td class="n">$1.297</td></tr><tr><td class="">Historias de Instagram</td><td class="n">$5.162</td><td class="n">$1.721</td><td class="n">$6.842</td><td class="n">$1.710</td></tr><tr><td class="">Historias de Facebook</td><td class="n">$965</td><td class="n">$965</td><td class="n">$2.449</td><td class="n">$2.449</td></tr><tr><td class="">Estados de WhatsApp</td><td class="n">$18.134</td><td class="n">$1.649</td><td class="n">$0</td><td class="n">—</td></tr><tr><td class="">Otras ubicaciones</td><td class="n">$232</td><td class="n">—</td><td class="n">$466</td><td class="n">$466</td></tr></tbody></table>
+  </section>
+</div>
+
+<div class="page">
+  <section>
+    <h2>Quién escribe</h2>
+    <p class="sub">Edad y género de quienes iniciaron una conversación, del 20 al 30/11.</p>
+    <table><thead><tr><th class="">Público</th><th class="n">Inversión</th><th class="n">Conversaciones</th><th class="n">Costo por conversación</th></tr></thead><tbody><tr><td class="">Mujeres 18–24</td><td class="n">$6.966</td><td class="n">5</td><td class="n">$1.393</td></tr><tr><td class="">Mujeres 25–34</td><td class="n">$25.827</td><td class="n">24</td><td class="n">$1.076</td></tr><tr><td class="">Mujeres 35–44</td><td class="n">$51.443</td><td class="n">50</td><td class="n">$1.029</td></tr><tr><td class="">Mujeres 45–54</td><td class="n">$45.612</td><td class="n">37</td><td class="n">$1.233</td></tr><tr><td class="">Mujeres 55–64</td><td class="n">$11.018</td><td class="n">10</td><td class="n">$1.102</td></tr><tr><td class="">Mujeres 65+</td><td class="n">$4.551</td><td class="n">3</td><td class="n">$1.517</td></tr><tr><td class="">Hombres (todas las edades)</td><td class="n">$29.733</td><td class="n">35</td><td class="n">$850</td></tr><tr><td class="">Sin dato</td><td class="n">$743</td><td class="n">0</td><td class="n">—</td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>Próximos pasos</h2>
+    <ol class="steps">
+      <li><strong>Renovar los primeros segundos de los videos.</strong> Con el material que ya tenemos: la cara de una quinceañera o la oferta escrita ("hasta 24 cuotas fijas") desde el primer segundo. Es lo que más influye en que la gente se quede a ver el anuncio.</li>
+      <li><strong>Concentrar el presupuesto en los anuncios que mejor funcionan</strong>: precio congelado, todo incluido y cuotas fijas. El de testimonios casi no recibe entrega y sale de la campaña.</li>
+      <li><strong>Medir ventas, no solo mensajes.</strong> Con los datos del salón calculamos cuánto cuesta cada visita y cada seña, que es lo que de verdad importa.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Lo que necesitamos del salón</h2>
+    <div class="ask"><ul>
+      <li>Cuántas de estas conversaciones dieron fecha y cantidad de invitados.</li>
+      <li>Cuántas visitas al salón se agendaron.</li>
+      <li>Cuántas señas o reservas se cerraron desde el 20/11.</li>
+      <li>Si es posible, marcar cada chat con una etiqueta en WhatsApp Business: Calificado, Visita, Presupuesto, Seña.</li>
+    </ul></div>
+  </section>
+  <section>
+    <h2>Definiciones</h2>
+    <dl>
+      <dt>Conversación iniciada</dt><dd>Una persona que tocó el anuncio y le escribió al WhatsApp del salón. Meta la cuenta dentro de los 7 días posteriores al clic.</dd>
+      <dt>Costo por conversación</dt><dd>Inversión dividida por conversaciones iniciadas.</dd>
+      <dt>CTR</dt><dd>Porcentaje de clics sobre las veces que se mostró el anuncio.</dd>
+      <dt>Gancho</dt><dd>Reproducciones de al menos 3 segundos sobre impresiones. Mide si el inicio del video frena el scroll.</dd>
+      <dt>Campaña anterior</dt><dd>"XV WhatsApp · Mensajes · Oct 22", la campaña del salón que empezó el 22/10 con el mismo objetivo y la misma zona.</dd>
+      <dt>CPM</dt><dd>Lo que cobra Meta por cada mil veces que muestra un anuncio.</dd>
+      <dt>Fuente</dt><dd>Administrador de anuncios de Meta, datos del 30/11 a la mañana. Meta puede ajustar levemente las cifras de los últimos días.</dd>
+    </dl>
+  </section>
+</div>
+</body></html>
