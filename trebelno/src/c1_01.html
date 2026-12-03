@@ -1,0 +1,394 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Trebelno · C1 · 01 Guiones y textos</title><style>/* Sistema visual "Claqueta" · Trebelno Recepciones · Agenda 2027 */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Montserrat:wght@500;700;800&display=swap');
+
+:root{
+  --papel:#faf6ef;
+  --papel-2:#f2ebdf;
+  --tinta:#1d1a17;
+  --tinta-2:#4a443d;
+  --tinta-3:#8a8178;
+  --linea:#ddd3c4;
+  --bordo:#7a1f2b;
+  --bordo-claro:#f3e3e3;
+  --oro:#b8914a;
+  --oro-claro:#f6edda;
+  --salvia:#2f5e55;
+  --salvia-claro:#e2ede9;
+  --var:#fff0a8;
+}
+@page{ size:A4; margin:14mm 14mm 16mm 14mm; }
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; }
+body{
+  background:#fff;
+  color:var(--tinta);
+  font-family:'Inter',sans-serif;
+  font-size:9.2pt;
+  line-height:1.45;
+  -webkit-print-color-adjust:exact; print-color-adjust:exact;
+}
+h1,h2,h3,.serif{ font-family:'Fraunces',Georgia,serif; font-weight:600; margin:0; }
+p{ margin:0 0 6px; }
+.page{ page-break-after:always; break-after:page; position:relative; }
+.page:last-child{ page-break-after:auto; break-after:auto; }
+.avoid{ break-inside:avoid; page-break-inside:avoid; }
+
+/* Variables a reemplazar */
+.var{ background:var(--var); border-bottom:1.5px solid #d9b800; padding:0 3px; border-radius:2px;
+  font-family:'JetBrains Mono',monospace; font-size:.86em; font-weight:600; white-space:nowrap; color:#3a3000; }
+.validar{ color:var(--bordo); font-weight:700; font-size:.8em; letter-spacing:.04em; }
+
+/* Portada */
+.portada{ height:265mm; display:flex; flex-direction:column; justify-content:space-between;
+  border:1.2px solid var(--tinta); padding:16mm 14mm; background:
+  repeating-linear-gradient(135deg, transparent 0 14px, rgba(29,26,23,.025) 14px 15px), var(--papel); }
+.portada .claqueta{ display:flex; height:16mm; border:1.2px solid var(--tinta); }
+.portada .claqueta span{ flex:1; background:var(--tinta); transform:skewX(-28deg); margin:0 6px; }
+.portada .claqueta span:nth-child(even){ background:var(--papel); }
+.portada .kicker{ letter-spacing:.32em; font-size:8pt; text-transform:uppercase; color:var(--tinta-2); }
+.portada h1{ font-size:44pt; line-height:1.02; font-weight:800; letter-spacing:-.01em; margin-top:8mm; }
+.portada h1 em{ font-style:italic; color:var(--bordo); font-weight:600; }
+.portada .sub{ font-size:12pt; color:var(--tinta-2); max-width:130mm; margin-top:6mm; }
+.portada .pie{ display:grid; grid-template-columns:repeat(4,1fr); border-top:1.2px solid var(--tinta); }
+.portada .pie div{ padding:8px 10px 0 0; }
+.portada .pie b{ display:block; font-size:7pt; letter-spacing:.2em; text-transform:uppercase; color:var(--tinta-3); font-weight:600; }
+.portada .pie span{ font-family:'Fraunces',serif; font-size:11pt; }
+
+/* Encabezado de sección */
+.sec{ display:flex; align-items:baseline; gap:10px; border-bottom:1.2px solid var(--tinta); padding-bottom:5px; margin:0 0 10px; }
+.sec .n{ font-family:'JetBrains Mono',monospace; font-size:8pt; color:var(--bordo); font-weight:700; }
+.sec h2{ font-size:19pt; }
+.sec .r{ margin-left:auto; font-size:7.5pt; letter-spacing:.18em; text-transform:uppercase; color:var(--tinta-3); }
+h3{ font-size:11.5pt; margin:10px 0 5px; }
+.lead{ font-size:10.5pt; color:var(--tinta-2); max-width:165mm; }
+
+/* Tarjetas y grillas */
+.grid{ display:grid; gap:8px; }
+.g2{ grid-template-columns:1fr 1fr; } .g3{ grid-template-columns:repeat(3,1fr); } .g4{ grid-template-columns:repeat(4,1fr); }
+.card{ background:#fff; border:1px solid var(--linea); border-radius:4px; padding:8px 10px; }
+.card.tinta{ background:var(--tinta); color:var(--papel); border-color:var(--tinta); }
+.card.oro{ background:var(--oro-claro); border-color:#e6d3ad; }
+.card.bordo{ background:var(--bordo-claro); border-color:#e8c9c9; }
+.card.salvia{ background:var(--salvia-claro); border-color:#c6dad3; }
+.lbl{ display:block; font-size:6.8pt; letter-spacing:.18em; text-transform:uppercase; color:var(--tinta-3); font-weight:600; margin-bottom:2px; }
+.card.tinta .lbl{ color:#bfb5a8; }
+.big{ font-family:'Fraunces',serif; font-size:22pt; font-weight:800; line-height:1; }
+ul.lim{ margin:2px 0 0; padding-left:14px; } ul.lim li{ margin-bottom:3px; }
+.chip{ display:inline-block; font-size:7pt; letter-spacing:.1em; text-transform:uppercase; font-weight:700;
+  padding:2px 7px; border-radius:20px; border:1px solid currentColor; margin-right:4px; }
+.chip.eco{ color:var(--bordo); } .chip.nuevo{ color:var(--salvia); } .chip.neutro{ color:var(--tinta-2); }
+
+/* Tablas */
+table{ width:100%; border-collapse:collapse; font-size:8.6pt; }
+th{ text-align:left; font-size:6.8pt; letter-spacing:.16em; text-transform:uppercase; color:var(--tinta-3); font-weight:600;
+  border-bottom:1.2px solid var(--tinta); padding:4px 6px; }
+td{ border-bottom:1px solid var(--linea); padding:5px 6px; vertical-align:top; }
+td.n{ font-family:'JetBrains Mono',monospace; font-weight:700; color:var(--bordo); width:26px; }
+.escribir{ border-bottom:1px dotted var(--tinta-3); min-width:60mm; height:16px; }
+
+/* Ficha de creativo */
+.cab{ display:grid; grid-template-columns:30mm 1fr auto; gap:10px; align-items:stretch; border:1.2px solid var(--tinta); margin-bottom:8px; }
+.cab .num{ background:var(--tinta); color:var(--papel); display:flex; flex-direction:column; justify-content:center; align-items:center; }
+.cab.nuevo .num{ background:var(--salvia); } .cab.eco .num{ background:var(--bordo); }
+.cab .num b{ font-family:'Fraunces',serif; font-size:34pt; font-weight:800; line-height:1; }
+.cab .num small{ font-size:6.5pt; letter-spacing:.2em; text-transform:uppercase; opacity:.8; }
+.cab .tit{ padding:7px 0; }
+.cab .tit h2{ font-size:17pt; line-height:1.1; margin:3px 0 4px; }
+.cab .tit .idea{ color:var(--tinta-2); font-size:9pt; }
+.cab .estado{ border-left:1.2px solid var(--tinta); padding:7px 10px; font-size:7.6pt; display:flex; flex-direction:column; justify-content:center; gap:3px; min-width:30mm; }
+.box{ display:inline-block; width:9px; height:9px; border:1.2px solid var(--tinta); margin-right:5px; vertical-align:-1px; background:#fff; }
+
+.ficha{ display:grid; grid-template-columns:repeat(4,1fr); border:1px solid var(--linea); background:#fff; margin-bottom:8px; }
+.ficha div{ padding:5px 8px; border-right:1px solid var(--linea); border-bottom:1px solid var(--linea); font-size:8.4pt; }
+.ficha div:nth-child(4n){ border-right:none; }
+
+.gancho{ display:grid; grid-template-columns:1fr 1fr 1fr; border:1.2px solid var(--bordo); background:var(--bordo-claro); margin-bottom:8px; }
+.nuevo-sec .gancho{ border-color:var(--salvia); background:var(--salvia-claro); }
+.gancho > div{ padding:7px 9px; border-right:1px dashed rgba(0,0,0,.15); }
+.gancho > div:last-child{ border-right:none; }
+.gancho .t{ font-family:'Fraunces',serif; font-size:11pt; font-weight:600; line-height:1.25; }
+.gancho .pantalla{ font-family:'Inter',sans-serif; font-weight:800; letter-spacing:.02em; font-size:10.5pt; text-transform:uppercase; }
+.gancho-tit{ display:flex; justify-content:space-between; align-items:baseline; }
+
+.variantes{ counter-reset:v; margin:0 0 8px; padding:0; list-style:none; }
+.variantes li{ display:grid; grid-template-columns:20px 1fr 1fr; gap:8px; padding:3px 0; border-bottom:1px solid var(--linea); font-size:8.5pt; }
+.variantes li b.l{ font-family:'JetBrains Mono',monospace; color:var(--bordo); }
+.variantes li.rec{ background:var(--oro-claro); }
+.variantes .scr{ font-weight:700; text-transform:uppercase; font-size:7.8pt; letter-spacing:.03em; color:var(--tinta-2); }
+
+/* Guion en riel */
+.riel{ position:relative; margin:4px 0 8px; }
+.beat{ display:grid; grid-template-columns:17mm 41mm 1fr 39mm; gap:0; border-bottom:1px solid var(--linea); background:#fff; }
+.beat > div{ padding:4px 7px; font-size:8.4pt; }
+.beat .tc{ font-family:'JetBrains Mono',monospace; font-weight:700; font-size:7.2pt; white-space:nowrap; background:var(--tinta); color:var(--papel); text-align:center; }
+.beat .pl{ color:var(--tinta-2); font-size:8pt; border-right:1px solid var(--linea); }
+.beat .dice{ font-family:'Fraunces',serif; font-size:9.6pt; }
+.beat .lee{ font-weight:800; text-transform:uppercase; font-size:7.8pt; letter-spacing:.02em; background:var(--papel-2); border-left:2px solid var(--oro); }
+.beat.h > div{ background:var(--papel-2); font-size:6.6pt; letter-spacing:.16em; text-transform:uppercase; color:var(--tinta-3); font-weight:600; font-family:'Inter',sans-serif; padding:3px 7px; }
+.beat.h .tc{ background:var(--papel-2); color:var(--tinta-3); }
+
+.check{ list-style:none; padding:0; margin:0; columns:2; column-gap:14px; }
+.check li{ break-inside:avoid; padding:2px 0 2px 16px; position:relative; font-size:8.4pt; }
+.check li::before{ content:''; position:absolute; left:0; top:4px; width:8px; height:8px; border:1.2px solid var(--tinta); background:#fff; }
+.check.one{ columns:1; }
+
+.ad{ border:1.2px solid var(--tinta); background:#fff; }
+.ad .row{ display:grid; grid-template-columns:30mm 1fr; border-bottom:1px solid var(--linea); }
+.ad .row:last-child{ border-bottom:none; }
+.ad .row > div{ padding:5px 8px; font-size:8.5pt; }
+.ad .row > div:first-child{ background:var(--papel-2); font-size:6.8pt; letter-spacing:.14em; text-transform:uppercase; font-weight:600; color:var(--tinta-2); }
+
+.nota{ border-left:3px solid var(--oro); padding:4px 9px; background:var(--oro-claro); font-size:8.4pt; margin-bottom:6px; }
+.nota.roja{ border-color:var(--bordo); background:var(--bordo-claro); }
+.mini{ font-size:7.6pt; color:var(--tinta-3); }
+.fuente{ font-size:7.4pt; color:var(--tinta-3); word-break:break-all; }
+.sep{ height:8px; }
+
+/* Cuestionario */
+.q{ display:grid; grid-template-columns:22px 1fr; gap:6px; padding:5px 0 3px; border-bottom:1px solid var(--linea); break-inside:avoid; }
+.q .qn{ font-family:'JetBrains Mono',monospace; font-weight:700; color:var(--bordo); font-size:8.4pt; padding-top:1px; }
+.q .qt{ font-weight:600; font-size:9pt; }
+.q .qt .star{ color:var(--oro); }
+.q .qh{ font-size:7.8pt; color:var(--tinta-3); margin-top:1px; }
+.q .lineas{ margin-top:4px; }
+.q .lineas i{ display:block; height:15px; border-bottom:1px dotted #b9ae9f; }
+.q .opts{ margin-top:3px; font-size:8.2pt; color:var(--tinta-2); }
+.q .opts span{ margin-right:12px; white-space:nowrap; }
+
+/* Fuente de cada plano */
+.src{ display:inline-block; font-size:6.4pt; font-weight:800; letter-spacing:.06em; padding:1px 5px; border-radius:3px; margin:0 3px 2px 0; color:#fff; vertical-align:1px; }
+.src.G{ background:var(--tinta); } .src.A{ background:var(--oro); } .src.IA{ background:var(--salvia); }
+
+/* Banda de título de cada documento */
+.doc{ display:grid; grid-template-columns:34mm 1fr; border:1.2px solid var(--tinta); margin-bottom:10px; }
+.doc .num{ background:var(--tinta); color:var(--papel); display:flex; flex-direction:column; justify-content:center; align-items:center; padding:8px; }
+.doc .num b{ font-family:'Fraunces',serif; font-size:40pt; font-weight:800; line-height:1; }
+.doc .num small{ font-size:6.5pt; letter-spacing:.2em; text-transform:uppercase; opacity:.85; text-align:center; }
+.doc .tit{ padding:9px 12px; }
+.doc .tit h1{ font-size:21pt; line-height:1.08; margin:4px 0 5px; }
+.doc .tit p{ color:var(--tinta-2); font-size:9.2pt; margin:0; }
+.doc .meta{ display:flex; gap:16px; margin-top:6px; font-size:7.6pt; color:var(--tinta-3); }
+.doc .meta b{ color:var(--tinta); font-weight:600; }
+.indice{ display:grid; grid-template-columns:repeat(4,1fr); gap:6px; margin-bottom:10px; }
+.indice div{ border-top:2px solid var(--tinta); padding-top:4px; font-size:8pt; }
+.indice div.on{ border-top-color:var(--bordo); }
+.indice b{ display:block; font-family:'Fraunces',serif; font-size:10.5pt; }
+
+/* Maqueta de pantalla 9:16 para subtítulos */
+.phone{ width:62mm; height:110.2mm; position:relative; border-radius:6px; overflow:hidden; flex:none;
+  background:linear-gradient(180deg,#2a1013 0%,#5a1a22 35%,#24120f 70%,#0e0a09 100%); font-family:'Montserrat',sans-serif; }
+.phone .luz{ position:absolute; inset:0; background:radial-gradient(circle at 30% 30%,rgba(255,180,120,.35),transparent 40%),radial-gradient(circle at 75% 45%,rgba(200,40,60,.4),transparent 45%); }
+.phone .persona{ position:absolute; left:50%; bottom:22%; transform:translateX(-50%); width:30mm; height:52mm; border-radius:15mm 15mm 4mm 4mm; background:rgba(0,0,0,.45); }
+.phone .zs{ position:absolute; left:3.8mm; right:3.8mm; top:14.06%; bottom:34.9%; border:1px dashed rgba(255,90,90,.9); }
+.phone .pill{ position:absolute; left:4.4mm; top:18%; background:rgba(0,0,0,.6); color:#fff; font-weight:500; font-size:5.6pt; padding:2px 6px; border-radius:20px; }
+.phone .oferta{ position:absolute; left:50%; transform:translateX(-50%); top:27%; background:var(--rojo-marca,#c4161c); color:#fff; font-weight:800; font-size:7pt; padding:4px 8px; border-radius:6px; text-align:center; line-height:1.2; white-space:nowrap; }
+.phone .sub{ position:absolute; left:4.4mm; right:4.4mm; bottom:37%; text-align:center; color:#fff; font-weight:700; font-size:10pt; line-height:1.15; text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 2px rgba(0,0,0,.9); }
+.phone .sub em{ font-style:normal; color:#ff4d55; }
+.phone .botones{ position:absolute; right:2mm; bottom:20%; display:flex; flex-direction:column; gap:3mm; }
+.phone .botones i{ width:4mm; height:4mm; border-radius:50%; background:rgba(255,255,255,.55); display:block; }
+.phone .cap{ position:absolute; left:3mm; bottom:5%; right:12mm; height:6mm; background:rgba(255,255,255,.12); border-radius:2px; }
+.phone .etq{ position:absolute; right:4mm; font-size:5pt; color:rgba(255,120,120,.95); font-family:'JetBrains Mono',monospace; }
+
+:root{ --bordo:#7a0f1c; --bordo-claro:#f8e6e8; --oro:#c4161c; --oro-claro:#fcecec; --papel-2:#f7eeef; --linea:#ead6d8; --tinta-3:#8c6f72; }
+.cab.eco .num{ background:linear-gradient(160deg,#c4161c 0%,#7a0f1c 100%); }
+.txt{ white-space:pre-line; font-size:8.6pt; line-height:1.38; }
+.tabla td, .tabla th{ font-size:8.3pt; }
+.kpi .big{ font-size:19pt; }
+.hora{ font-family:'JetBrains Mono',monospace; font-weight:700; font-size:7.6pt; white-space:nowrap; }
+.eco-sec .idea{ font-size:8.4pt; } .eco-sec .variantes li{ font-size:8pt; padding:2px 0; } .eco-sec .beat > div{ padding:3px 6px; font-size:8pt; }
+.eco-sec .beat .dice{ font-size:9pt; } .eco-sec .ad .row > div{ padding:3px 8px; } .eco-sec .txt{ font-size:8pt; line-height:1.3; } .eco-sec .nota{ font-size:8pt; }
+.wsp{ background:#eef7ee; border:1px solid #cfe5cf; border-radius:6px; padding:7px 10px; font-size:8.6pt; white-space:pre-line; }
+</style></head><body><section class="page"><div class="doc"><div class="num"><small>Trebelno · XV 2027</small><b>01</b><small>Campaña 1 · 15 días</small></div>
+    <div class="tit"><span class="chip eco">Campaña 1 · ángulo ganador · Meta Ads</span><h1>Guiones y textos de los seis anuncios</h1><p>Una hoja por anuncio: los tres ganchos, el guion segundo a segundo y el texto para Meta. Todo lo que dice Sebastián sale de la propuesta real del salón.</p>
+    <div class="meta"><span>Para: <b>Sebastián · Javi</b></span><span>Versión: <b>v1 · 3 de diciembre de 2026</b></span><span>Dirección: <b>Jona</b></span><span>A cámara: <b>Sebastián</b></span><span>Rodaje y edición: <b>Javi</b></span></div></div></div>
+    <div class="indice"><div class=""><span class="mini">C1 · 00</span><b>Estrategia y pauta</b><span class="mini">Jona · Sebastián</span></div><div class="on"><span class="mini">C1 · 01</span><b>Guiones y textos</b><span class="mini">Sebastián · Javi</span></div><div class=""><span class="mini">C1 · 02</span><b>Plan de grabación</b><span class="mini">Javi · filmmaker</span></div><div class=""><span class="mini">C1 · 03</span><b>Plan de edición</b><span class="mini">Javi · editor</span></div></div><div class="sec"><span class="n">★</span><h2>Lo que se repite en los seis</h2><span class="r">Leer antes de grabar</span></div>
+    <div class="grid g3">
+      <div class="card oro"><span class="lbl">La oferta, siempre igual</span><span class="serif" style="font-size:12.5pt">80 invitados · todo incluido · desde $7.980.000</span><br>Precio final congelado · seña de $500.000 · el resto mes a mes hasta 10 días antes del evento.</div>
+      <div class="card"><span class="lbl">Cómo habla Sebastián</span>Le habla a una sola mamá. Frases cortas, con voseo, mirando a lente. Los números se dicen completos y despacio: «siete millones novecientos ochenta mil». Si se traba, repite la frase entera.</div>
+      <div class="card"><span class="lbl">El cierre</span>Siempre a WhatsApp y pidiendo dos datos: la fecha y la cantidad de invitados. El 02 usa la palabra «CONGELAR». Ninguno promete algo que no esté en la propuesta.</div>
+    </div>
+    <div class="nota" style="margin-top:8px">Fuente de cada plano: <span class="src G">GRABAR</span> se graba en la jornada · <span class="src A">ARCHIVO</span> sale del material de fiestas reales y de los testimonios de madres. Lo amarillo se completa con el salón antes de grabar; <span class="validar">[VALIDAR]</span> es una frase que Sebastián tiene que aprobar.</div>
+    <h3>Índice</h3>
+    <table class="tabla" style="table-layout:fixed"><colgroup><col style="width:8mm"><col style="width:46mm"><col style="width:30mm"><col><col style="width:44mm"></colgroup><tr><th>#</th><th>Anuncio</th><th>Ángulo</th><th>Gancho A (pantalla)</th><th>Título en Meta</th></tr><tr><td><b>01</b></td><td><b>¿Cuánto sale un 15 en 2027?</b></td><td>La pregunta del ganador</td><td>¿Cuánto sale un 15 en 2027?</td><td>Tu 15 en 2027, desde $7.980.000</td></tr><tr><td><b>02</b></td><td><b>Todo aumenta. Tu fiesta, no.</b></td><td>Precio congelado</td><td>Todo aumenta. Tu fiesta, no.</td><td>Congelá el precio de tus XV</td></tr><tr><td><b>03</b></td><td><b>Con $500.000, la fecha es tuya</b></td><td>La seña</td><td>Con $500.000 reservás tu fecha</td><td>Reservá tus XV con $500.000</td></tr><tr><td><b>04</b></td><td><b>Todo esto entra en el precio</b></td><td>Todo incluido</td><td>Todo esto entra en el precio</td><td>Todo incluido, precio congelado</td></tr><tr><td><b>05</b></td><td><b>«<span class="var">FRASE MAMÁ</span>»</b></td><td>Lo que dicen las mamás</td><td>Frase de la mamá, resumida</td><td>Lo cuentan las mamás</td></tr><tr><td><b>06</b></td><td><b>Hagamos la cuenta: tu 15, mes a mes</b></td><td>La cuenta con tu fecha</td><td>¿Cuánto por mes? Hagamos la cuenta</td><td>Tu 15 en 2027, mes a mes</td></tr></table>
+    <div class="grid g2" style="margin-top:10px">
+      <div class="card"><span class="lbl">Por qué seis y no más</span>Con ARS 36.000 por día, Meta puede darle a cada anuncio unos $6.000 diarios: alcanza para que en 3 o 4 días se vea cuál gana. Con más anuncios, ninguno llega a juntar datos.</div>
+      <div class="card"><span class="lbl">Por qué tres ganchos por anuncio</span>La renovación no necesita otra jornada: se cambian los primeros 3 segundos y la primera línea del texto. Los 18 ganchos se graban el mismo día.</div>
+    </div></section><section class="page eco-sec">
+  <div class="cab eco">
+    <div class="num"><small>Anuncio</small><b>01</b><small>La pregunta del ganador</small></div>
+    <div class="tit"><span class="chip eco">Ángulo ganador</span><span class="chip neutro">Dónde: Pista con las luces encendidas</span>
+      <h2>¿Cuánto sale un 15 en 2027?</h2><div class="idea">Es el anuncio ganador hecho de nuevo: abre con la misma pregunta, pero ahora la responde Sebastián a cámara y con el número real. El ganador nunca dio el precio; este sí, y así llegan mensajes de gente que ya sabe cuánto sale.</div></div>
+    <div class="estado"><span><i class="box"></i>Validado</span><span><i class="box"></i>Grabado</span><span><i class="box"></i>Editado A</span><span><i class="box"></i>Editado B y C</span><span><i class="box"></i>En Meta</span></div>
+  </div>
+  <p class="mini" style="margin:0 0 4px"><b>Utilería:</b> Hoja A4 con «$7.980.000» escrito en fibrón grueso · <b>Duración:</b> 25 a 30 s · <b>Formato:</b> 9:16</p>
+  <span class="lbl">Tres ganchos · A sale el día 1 · B entra en la renovación del día 8 · C queda de reserva</span>
+  <ul class="variantes"><li class="rec"><b class="l">A</b><span>«¿Cuánto sale un cumple de 15 en 2027? Te lo digo con números.»<br><span class="mini">Sebastián en la pista, plano medio, sostiene la hoja dada vuelta</span></span><span class="scr">¿Cuánto sale un 15 en 2027?</span></li><li class=""><b class="l">B</b><span>«Si tu hija cumple 15 en 2027, guardá este video.»<br><span class="mini">Mismo plano; señala a cámara en «tu hija»</span></span><span class="scr">¿Cumple 15 en 2027?</span></li><li class=""><b class="l">C</b><span>«Siete millones novecientos ochenta mil. Eso sale un 15 con todo incluido. Y no aumenta.»<br><span class="mini">Arranca con la hoja ya mostrando el número</span></span><span class="scr">$7.980.000 · todo incluido</span></li></ul>
+  <div class="riel"><div class="beat h"><div class="tc">Tiempo</div><div class="pl">Plano · fuente</div><div>Qué dice Sebastián</div><div>Texto en pantalla</div></div><div class="beat avoid"><div class="tc">0–3 s</div><div class="pl"><span class="src G">GRABAR</span><br>Pista · hoja dada vuelta</div><div class="dice">Gancho</div><div class="lee">¿CUÁNTO SALE UN 15 EN 2027?</div></div><div class="beat avoid"><div class="tc">3–8 s</div><div class="pl"><span class="src G">GRABAR</span><br>Da vuelta la hoja</div><div class="dice">«Desde siete millones novecientos ochenta mil, para 80 invitados, con todo incluido.»</div><div class="lee">DESDE $7.980.000 · 80 INVITADOS · TODO INCLUIDO</div></div><div class="beat avoid"><div class="tc">8–14 s</div><div class="pl"><span class="src A">ARCHIVO</span><br>Fiestas reales: pista, catering y barra (VO)</div><div class="dice">«Y el precio queda congelado el día que reservás. Lo que reservás hoy es lo que pagás.»</div><div class="lee">PRECIO CONGELADO</div></div><div class="beat avoid"><div class="tc">14–20 s</div><div class="pl"><span class="src G">GRABAR</span><br>Plano medio</div><div class="dice">«Reservás con quinientos mil y el resto lo pagás mes a mes, hasta diez días antes de la fiesta.»</div><div class="lee">SEÑA $500.000 · CUOTAS MENSUALES</div></div><div class="beat avoid"><div class="tc">20–26 s</div><div class="pl"><span class="src G">GRABAR</span><br>Primer plano, cierre</div><div class="dice">«Escribinos la fecha y cuántos invitados, y te cotizamos en el momento.»</div><div class="lee">ESCRIBINOS TU FECHA →</div></div></div>
+  <div class="ad avoid">
+    <div class="row"><div>Texto principal</div><div class="txt">¿Cuánto sale un cumple de 15 en 2027? 🎉
+
+En Trebelno, una fiesta para 80 invitados con todo incluido sale desde $7.980.000. Y cuando reservás, el precio final queda congelado: lo que reservás hoy es lo que pagás.
+
+💳 Seña de $500.000 y el resto en cuotas mensuales, hasta 10 días antes de la fiesta
+✅ Catering, barra de tragos, bebidas libres, DJ, luces, pantallas, ambientación y fotografía
+
+📍 Burzaco · hasta 140 invitados
+
+Escribinos por WhatsApp con la fecha y la cantidad de invitados, y te cotizamos en el momento 👇</div></div>
+    <div class="row"><div>Título</div><div><b>Tu 15 en 2027, desde $7.980.000</b></div></div>
+    <div class="row"><div>Descripción</div><div>Todo incluido · precio congelado</div></div>
+    <div class="row"><div>Primera línea B</div><div>¿Tu hija cumple 15 en 2027? Guardá esta info 👇 <span class="mini">(reemplaza la primera línea cuando sale el gancho B)</span></div></div>
+    <div class="row"><div>Botón</div><div>Enviar mensaje de WhatsApp</div></div>
+  </div>
+  <div class="nota" style="margin-top:6px"><b>Nota.</b> El número va escrito a mano en la hoja: se ve real y se lee sin sonido. Confirmar que «desde $7.980.000» vale para cualquier fecha de 2027 y no solo para abril y mayo <span class="validar">[VALIDAR]</span>.</div>
+</section><section class="page eco-sec">
+  <div class="cab eco">
+    <div class="num"><small>Anuncio</small><b>02</b><small>Precio congelado</small></div>
+    <div class="tit"><span class="chip eco">Ángulo ganador</span><span class="chip neutro">Dónde: Barra</span>
+      <h2>Todo aumenta. Tu fiesta, no.</h2><div class="idea">La promesa central del ganador: lo que reservás hoy es lo que pagás. Con un objeto del salón (frapera con hielo) se entiende sin sonido en el primer segundo.</div></div>
+    <div class="estado"><span><i class="box"></i>Validado</span><span><i class="box"></i>Grabado</span><span><i class="box"></i>Editado A</span><span><i class="box"></i>Editado B y C</span><span><i class="box"></i>En Meta</span></div>
+  </div>
+  <p class="mini" style="margin:0 0 4px"><b>Utilería:</b> Frapera con hielo y una etiqueta de precio («$7.980.000») plastificada · <b>Duración:</b> 25 a 30 s · <b>Formato:</b> 9:16</p>
+  <span class="lbl">Tres ganchos · A sale el día 1 · B entra en la renovación del día 8 · C queda de reserva</span>
+  <ul class="variantes"><li class="rec"><b class="l">A</b><span>«En 2027 todo va a costar más. Tu fiesta de 15, no.»<br><span class="mini">Sebastián hunde la etiqueta en el hielo y levanta la vista a cámara</span></span><span class="scr">Todo aumenta. Tu fiesta, no.</span></li><li class=""><b class="l">B</b><span>«¿Te dijeron que el precio del salón se ajusta? Acá no.»<br><span class="mini">Plano medio en la barra, niega con la cabeza</span></span><span class="scr">¿Se ajusta? Acá no.</span></li><li class=""><b class="l">C</b><span>«Lo que reservás hoy es lo que pagás. Te explico.»<br><span class="mini">Primer plano de la etiqueta en el hielo → Sebastián</span></span><span class="scr">Lo que reservás hoy es lo que pagás</span></li></ul>
+  <div class="riel"><div class="beat h"><div class="tc">Tiempo</div><div class="pl">Plano · fuente</div><div>Qué dice Sebastián</div><div>Texto en pantalla</div></div><div class="beat avoid"><div class="tc">0–3 s</div><div class="pl"><span class="src G">GRABAR</span><br>Etiqueta en la frapera</div><div class="dice">Gancho</div><div class="lee">TODO AUMENTA. TU FIESTA, NO.</div></div><div class="beat avoid"><div class="tc">3–9 s</div><div class="pl"><span class="src G">GRABAR</span><br>Plano medio en la barra</div><div class="dice">«Cuando reservás en Trebelno, el valor final de tu fiesta queda congelado. No se ajusta.» <span class="validar">[VALIDAR]</span></div><div class="lee">PRECIO FINAL CONGELADO</div></div><div class="beat avoid"><div class="tc">9–15 s</div><div class="pl"><span class="src A">ARCHIVO</span><br>Fiestas reales: salón armado y mesa dulce (VO)</div><div class="dice">«Ochenta invitados, todo incluido, desde siete millones novecientos ochenta mil.»</div><div class="lee">DESDE $7.980.000 · 80 INVITADOS</div></div><div class="beat avoid"><div class="tc">15–21 s</div><div class="pl"><span class="src G">GRABAR</span><br>Plano medio</div><div class="dice">«Dejás quinientos mil de seña y vas pagando mes a mes. Mientras todo sube, tu fiesta ya se está pagando.»</div><div class="lee">SEÑA $500.000 · MES A MES</div></div><div class="beat avoid"><div class="tc">21–27 s</div><div class="pl"><span class="src G">GRABAR</span><br>Primer plano, cierre</div><div class="dice">«Escribí CONGELAR con tu fecha y te pasamos el presupuesto.»</div><div class="lee">ESCRIBÍ «CONGELAR» →</div></div></div>
+  <div class="ad avoid">
+    <div class="row"><div>Texto principal</div><div class="txt">Todo aumenta. Tu fiesta de 15, no 🧊
+
+En Trebelno, el día que reservás el precio final queda congelado. Lo que reservás hoy es lo que pagás, aunque la fiesta sea a fin de 2027.
+
+✅ 80 invitados, todo incluido, desde $7.980.000
+💳 Seña de $500.000 y cuotas mensuales hasta 10 días antes del evento
+
+📍 Burzaco
+
+Escribinos «CONGELAR» con tu fecha y te pasamos el presupuesto 👇</div></div>
+    <div class="row"><div>Título</div><div><b>Congelá el precio de tus XV</b></div></div>
+    <div class="row"><div>Descripción</div><div>Lo que reservás hoy es lo que pagás</div></div>
+    <div class="row"><div>Primera línea B</div><div>¿Te dijeron que el precio del salón se ajusta? En Trebelno, no 🧊 <span class="mini">(reemplaza la primera línea cuando sale el gancho B)</span></div></div>
+    <div class="row"><div>Botón</div><div>Enviar mensaje de WhatsApp</div></div>
+  </div>
+  <div class="nota" style="margin-top:6px"><b>Nota.</b> El título es el mismo del anuncio ganador: ya está probado. «No se ajusta» solo si el salón confirma que las cuotas tampoco tienen ajuste <span class="validar">[VALIDAR]</span>.</div>
+</section><section class="page eco-sec">
+  <div class="cab eco">
+    <div class="num"><small>Anuncio</small><b>03</b><small>La seña</small></div>
+    <div class="tit"><span class="chip eco">Ángulo ganador</span><span class="chip neutro">Dónde: Mesa armada del salón</span>
+      <h2>Con $500.000, la fecha es tuya</h2><div class="idea">Bajamos la barrera de entrada: en vez del total, el número para empezar. Un almanaque 2027 con un sábado marcado en rojo dice «tu fecha» sin palabras.</div></div>
+    <div class="estado"><span><i class="box"></i>Validado</span><span><i class="box"></i>Grabado</span><span><i class="box"></i>Editado A</span><span><i class="box"></i>Editado B y C</span><span><i class="box"></i>En Meta</span></div>
+  </div>
+  <p class="mini" style="margin:0 0 4px"><b>Utilería:</b> Almanaque 2027 grande (A2 impreso) y fibrón rojo · <b>Duración:</b> 25 a 30 s · <b>Formato:</b> 9:16</p>
+  <span class="lbl">Tres ganchos · A sale el día 1 · B entra en la renovación del día 8 · C queda de reserva</span>
+  <ul class="variantes"><li class="rec"><b class="l">A</b><span>«Con quinientos mil, tu fecha de 2027 ya es tuya.»<br><span class="mini">Sebastián marca un sábado del almanaque con el fibrón rojo</span></span><span class="scr">Con $500.000 reservás tu fecha</span></li><li class=""><b class="l">B</b><span>«¿Cuánto necesitás hoy para reservar los 15 de 2027? Menos de lo que pensás.»<br><span class="mini">Plano medio, almanaque detrás</span></span><span class="scr">¿Cuánto necesitás para reservar?</span></li><li class=""><b class="l">C</b><span>«Los sábados de 2027 ya se están reservando.» <span class="validar">[VALIDAR]</span><br><span class="mini">Detalle del almanaque con fechas tachadas reales</span></span><span class="scr">Los sábados 2027 se están reservando</span></li></ul>
+  <div class="riel"><div class="beat h"><div class="tc">Tiempo</div><div class="pl">Plano · fuente</div><div>Qué dice Sebastián</div><div>Texto en pantalla</div></div><div class="beat avoid"><div class="tc">0–3 s</div><div class="pl"><span class="src G">GRABAR</span><br>Marca el sábado en el almanaque</div><div class="dice">Gancho</div><div class="lee">CON $500.000 RESERVÁS TU FECHA</div></div><div class="beat avoid"><div class="tc">3–9 s</div><div class="pl"><span class="src G">GRABAR</span><br>Plano medio con el almanaque</div><div class="dice">«Dejás quinientos mil de seña y la fecha queda reservada, con el precio congelado.»</div><div class="lee">SEÑA $500.000 · PRECIO CONGELADO</div></div><div class="beat avoid"><div class="tc">9–15 s</div><div class="pl"><span class="src A">ARCHIVO</span><br>Fiestas reales: entrada y pista (VO)</div><div class="dice">«El resto lo pagás mes a mes, hasta diez días antes de la fiesta.»</div><div class="lee">EL RESTO, MES A MES</div></div><div class="beat avoid"><div class="tc">15–21 s</div><div class="pl"><span class="src A">ARCHIVO</span><br>Ráfaga de sectores (VO)</div><div class="dice">«Fiesta para ochenta invitados, todo incluido, desde siete millones novecientos ochenta mil.»</div><div class="lee">TODO INCLUIDO · DESDE $7.980.000</div></div><div class="beat avoid"><div class="tc">21–27 s</div><div class="pl"><span class="src G">GRABAR</span><br>Señala el almanaque, cierre</div><div class="dice">«Decime qué fecha querés y te digo si está libre.»</div><div class="lee">ESCRIBINOS TU FECHA →</div></div></div>
+  <div class="ad avoid">
+    <div class="row"><div>Texto principal</div><div class="txt">Con $500.000 reservás la fecha de los 15 en 2027 📅
+
+Dejás la seña, la fecha queda tuya y el precio final queda congelado. El resto lo pagás mes a mes, hasta 10 días antes de la fiesta.
+
+✅ 80 invitados, todo incluido, desde $7.980.000
+✅ Catering, barra de tragos, bebidas libres, DJ, luces, pantallas y fotografía
+
+📍 Burzaco · hasta 140 invitados
+
+Escribinos tu fecha y te decimos si está libre 👇</div></div>
+    <div class="row"><div>Título</div><div><b>Reservá tus XV con $500.000</b></div></div>
+    <div class="row"><div>Descripción</div><div>Precio congelado · todo incluido</div></div>
+    <div class="row"><div>Primera línea B</div><div>¿Cuánto necesitás hoy para reservar los 15 de 2027? Menos de lo que pensás 👇 <span class="mini">(reemplaza la primera línea cuando sale el gancho B)</span></div></div>
+    <div class="row"><div>Botón</div><div>Enviar mensaje de WhatsApp</div></div>
+  </div>
+  <div class="nota" style="margin-top:6px"><b>Nota.</b> Las fechas tachadas del gancho C tienen que ser reales: Meta y la gente castigan la escasez inventada. Si no hay fechas tomadas para mostrar, el gancho C no se usa.</div>
+</section><section class="page eco-sec">
+  <div class="cab eco">
+    <div class="num"><small>Anuncio</small><b>04</b><small>Todo incluido</small></div>
+    <div class="tit"><span class="chip eco">Ángulo ganador</span><span class="chip neutro">Dónde: Recorrido: salón → barra → parque → cabina del DJ → pista</span>
+      <h2>Todo esto entra en el precio</h2><div class="idea">«Todo incluido» tuvo el mejor CTR de la campaña actual (3,74%). Ahora lo cuenta Sebastián caminando el salón, con los 8 servicios de la propuesta y un contador de 1/8 a 8/8.</div></div>
+    <div class="estado"><span><i class="box"></i>Validado</span><span><i class="box"></i>Grabado</span><span><i class="box"></i>Editado A</span><span><i class="box"></i>Editado B y C</span><span><i class="box"></i>En Meta</span></div>
+  </div>
+  <p class="mini" style="margin:0 0 4px"><b>Utilería:</b> Gimbal · salón armado con luces · <b>Duración:</b> 25 a 30 s · <b>Formato:</b> 9:16</p>
+  <span class="lbl">Tres ganchos · A sale el día 1 · B entra en la renovación del día 8 · C queda de reserva</span>
+  <ul class="variantes"><li class="rec"><b class="l">A</b><span>«Fiesta de 15 todo incluido: te muestro qué entra en el precio.»<br><span class="mini">Sebastián entra al cuadro caminando y hace el gesto de «vení»</span></span><span class="scr">Todo esto entra en el precio</span></li><li class=""><b class="l">B</b><span>«Ocho cosas que en Trebelno no pagás aparte.»<br><span class="mini">Levanta la mano y cuenta con los dedos</span></span><span class="scr">8 cosas que no pagás aparte</span></li><li class=""><b class="l">C</b><span>Ráfaga de 8 planos de 0,3 s + «Todo esto, con precio congelado.»<br><span class="mini">Ráfaga: un plano por servicio, al ritmo de la música</span></span><span class="scr">Todo esto, precio congelado</span></li></ul>
+  <div class="riel"><div class="beat h"><div class="tc">Tiempo</div><div class="pl">Plano · fuente</div><div>Qué dice Sebastián</div><div>Texto en pantalla</div></div><div class="beat avoid"><div class="tc">0–3 s</div><div class="pl"><span class="src G">GRABAR</span><br>Walk &amp; talk: entra al cuadro</div><div class="dice">Gancho</div><div class="lee">TODO ESTO ENTRA EN EL PRECIO</div></div><div class="beat avoid"><div class="tc">3–8 s</div><div class="pl"><span class="src G">GRABAR</span><span class="src A">ARCHIVO</span><br>Mesa armada + platos del archivo</div><div class="dice">«Uno: catering de primer nivel, con cuatro menús para elegir.»</div><div class="lee">1/8 CATERING · 4 MENÚS</div></div><div class="beat avoid"><div class="tc">8–14 s</div><div class="pl"><span class="src G">GRABAR</span><span class="src A">ARCHIVO</span><br>Barra → salón</div><div class="dice">«Dos y tres: barra de tragos y bebidas libres. Cuatro: el salón, completamente equipado.»</div><div class="lee">2/8 BARRA · 3/8 BEBIDAS · 4/8 SALÓN</div></div><div class="beat avoid"><div class="tc">14–20 s</div><div class="pl"><span class="src G">GRABAR</span><span class="src A">ARCHIVO</span><br>Parque → cabina del DJ</div><div class="dice">«Cinco y seis: la ambientación y nuestro parque natural. Siete: DJ, sonido, luces y pantallas.»</div><div class="lee">5/8 AMBIENTACIÓN · 6/8 PARQUE · 7/8 DJ Y LUCES</div></div><div class="beat avoid"><div class="tc">20–24 s</div><div class="pl"><span class="src A">ARCHIVO</span><br>Fotógrafo en una fiesta real</div><div class="dice">«Ocho: fotografía profesional.»</div><div class="lee">8/8 FOTOGRAFÍA</div></div><div class="beat avoid"><div class="tc">24–30 s</div><div class="pl"><span class="src G">GRABAR</span><br>Pista, a cámara</div><div class="dice">«Todo eso, para ochenta invitados, desde siete millones novecientos ochenta mil y con el precio congelado. Pedime el detalle por WhatsApp.»</div><div class="lee">DESDE $7.980.000 · PEDÍ EL DETALLE →</div></div></div>
+  <div class="ad avoid">
+    <div class="row"><div>Texto principal</div><div class="txt">Todo esto entra en el precio de tu fiesta de 15 ✨
+
+✔️ Catering de primer nivel (4 menús a elección)
+✔️ Barra de tragos
+✔️ Bebidas libres
+✔️ Salón completamente equipado
+✔️ Ambientación
+✔️ Parque natural ambientado
+✔️ DJ, sonido, iluminación y pantallas
+✔️ Fotografía profesional
+
+80 invitados desde $7.980.000, con el precio congelado. Escribinos y te mandamos el detalle del paquete para tu fecha 👇
+
+📍 Burzaco</div></div>
+    <div class="row"><div>Título</div><div><b>Todo incluido, precio congelado</b></div></div>
+    <div class="row"><div>Descripción</div><div>Pedí el detalle del paquete</div></div>
+    <div class="row"><div>Primera línea B</div><div>8 cosas que en Trebelno no pagás aparte 👇 <span class="mini">(reemplaza la primera línea cuando sale el gancho B)</span></div></div>
+    <div class="row"><div>Botón</div><div>Enviar mensaje de WhatsApp</div></div>
+  </div>
+  <div class="nota" style="margin-top:6px"><b>Nota.</b> Los 8 ítems son textuales de la propuesta. Lo que no esté armado en la jornada sale del archivo.</div>
+</section><section class="page eco-sec">
+  <div class="cab eco">
+    <div class="num"><small>Anuncio</small><b>05</b><small>Lo que dicen las mamás</small></div>
+    <div class="tit"><span class="chip eco">Ángulo ganador</span><span class="chip neutro">Dónde: Archivo + cierre en la pista</span>
+      <h2>«<span class="var">FRASE MAMÁ</span>»</h2><div class="idea">Una mamá real abre el anuncio y Sebastián cierra con la oferta del ganador. Suma la prueba social que falta en los otros cinco, sin salir del ángulo económico.</div></div>
+    <div class="estado"><span><i class="box"></i>Validado</span><span><i class="box"></i>Grabado</span><span><i class="box"></i>Editado A</span><span><i class="box"></i>Editado B y C</span><span><i class="box"></i>En Meta</span></div>
+  </div>
+  <p class="mini" style="margin:0 0 4px"><b>Utilería:</b> Testimonios de madres del archivo · <b>Duración:</b> 25 a 30 s · <b>Formato:</b> 9:16</p>
+  <span class="lbl">Tres ganchos · A sale el día 1 · B entra en la renovación del día 8 · C queda de reserva</span>
+  <ul class="variantes"><li class="rec"><b class="l">A</b><span>Frase textual de una mamá sobre la tranquilidad o el pago: «<span class="var">FRASE MAMÁ</span>»<br><span class="mini">Entrada de la quinceañera → corte seco a la mamá</span></span><span class="scr">Frase de la mamá, resumida</span></li><li class=""><b class="l">B</b><span>Otra mamá: «<span class="var">FRASE MAMÁ 2</span>»<br><span class="mini">Vals → mamá emocionada</span></span><span class="scr">Frase de la mamá 2, resumida</span></li><li class=""><b class="l">C</b><span>Sebastián: «Esto es lo que más nos dicen las mamás después de la fiesta.»<br><span class="mini">Sebastián en la pista → corte al testimonio</span></span><span class="scr">Lo que nos dicen las mamás</span></li></ul>
+  <div class="riel"><div class="beat h"><div class="tc">Tiempo</div><div class="pl">Plano · fuente</div><div>Qué dice Sebastián</div><div>Texto en pantalla</div></div><div class="beat avoid"><div class="tc">0–3 s</div><div class="pl"><span class="src A">ARCHIVO</span><br>Entrada de la quinceañera → mamá</div><div class="dice">Gancho</div><div class="lee">FRASE DE LA MAMÁ</div></div><div class="beat avoid"><div class="tc">3–10 s</div><div class="pl"><span class="src A">ARCHIVO</span><br>Testimonio de la mamá</div><div class="dice"><span class="var">FRASE MAMÁ 3</span></div><div class="lee">FRASE CLAVE EN PANTALLA</div></div><div class="beat avoid"><div class="tc">10–16 s</div><div class="pl"><span class="src A">ARCHIVO</span><br>Vals, velas, pista (VO del testimonio)</div><div class="dice">Continúa el testimonio</div><div class="lee">—</div></div><div class="beat avoid"><div class="tc">16–22 s</div><div class="pl"><span class="src G">GRABAR</span><br>Sebastián en la pista</div><div class="dice">«Tu fiesta de 15 en 2027: ochenta invitados, todo incluido, desde siete millones novecientos ochenta mil, con el precio congelado.»</div><div class="lee">DESDE $7.980.000 · PRECIO CONGELADO</div></div><div class="beat avoid"><div class="tc">22–28 s</div><div class="pl"><span class="src G">GRABAR</span><br>Primer plano, cierre</div><div class="dice">«Reservás con quinientos mil. Escribinos tu fecha.»</div><div class="lee">SEÑA $500.000 · ESCRIBINOS →</div></div></div>
+  <div class="ad avoid">
+    <div class="row"><div>Texto principal</div><div class="txt">«<span class="var">FRASE MAMÁ</span>» 💛
+
+Así lo vivieron las familias en Trebelno. Si los 15 son en 2027: 80 invitados, todo incluido, desde $7.980.000 y con el precio final congelado.
+
+💳 Seña de $500.000 y el resto mes a mes
+
+📍 Burzaco
+
+Escribinos por WhatsApp con la fecha y la cantidad de invitados, y te cotizamos en el momento 👇</div></div>
+    <div class="row"><div>Título</div><div><b>Lo cuentan las mamás</b></div></div>
+    <div class="row"><div>Descripción</div><div>Todo incluido · precio congelado</div></div>
+    <div class="row"><div>Primera línea B</div><div>«<span class="var">FRASE MAMÁ 2</span>» 💛 <span class="mini">(reemplaza la primera línea cuando sale el gancho B)</span></div></div>
+    <div class="row"><div>Botón</div><div>Enviar mensaje de WhatsApp</div></div>
+  </div>
+  <div class="nota" style="margin-top:6px"><b>Nota.</b> Solo frases textuales: en pantalla se pueden resumir, nunca inventar. Javi transcribe los testimonios y marca las 3 mejores frases de madres antes de la jornada. Confirmar que esas familias autorizaron el uso en publicidad paga.</div>
+</section><section class="page eco-sec">
+  <div class="cab eco">
+    <div class="num"><small>Anuncio</small><b>06</b><small>La cuenta con tu fecha</small></div>
+    <div class="tit"><span class="chip eco">Ángulo ganador</span><span class="chip neutro">Dónde: Mesa armada con luz cálida</span>
+      <h2>Hagamos la cuenta: tu 15, mes a mes</h2><div class="idea">El anuncio de cuotas de la campaña actual tuvo buen CTR pero salió caro: prometía sin mostrar. Acá Sebastián hace la cuenta real a mano, con un mes de ejemplo, y el que mira entiende que cuanto antes reserva, menos paga por mes.</div></div>
+    <div class="estado"><span><i class="box"></i>Validado</span><span><i class="box"></i>Grabado</span><span><i class="box"></i>Editado A</span><span><i class="box"></i>Editado B y C</span><span><i class="box"></i>En Meta</span></div>
+  </div>
+  <p class="mini" style="margin:0 0 4px"><b>Utilería:</b> Block blanco grande y fibrón negro · <b>Duración:</b> 25 a 30 s · <b>Formato:</b> 9:16</p>
+  <span class="lbl">Tres ganchos · A sale el día 1 · B entra en la renovación del día 8 · C queda de reserva</span>
+  <ul class="variantes"><li class="rec"><b class="l">A</b><span>«¿Cuánto pagás por mes si los 15 son en <span class="var">MES EJEMPLO</span> de 2027? Hagamos la cuenta.»<br><span class="mini">Sebastián destapa el fibrón sobre el block</span></span><span class="scr">¿Cuánto por mes? Hagamos la cuenta</span></li><li class=""><b class="l">B</b><span>«La cuenta que hacen todas las mamás antes de reservar.»<br><span class="mini">Primer plano del block con el número</span></span><span class="scr">La cuenta de las mamás</span></li><li class=""><b class="l">C</b><span>«Cuanto antes reservás, menos pagás por mes. Te muestro.»<br><span class="mini">Sebastián da vuelta el block hacia cámara</span></span><span class="scr">Cuanto antes, menos por mes</span></li></ul>
+  <div class="riel"><div class="beat h"><div class="tc">Tiempo</div><div class="pl">Plano · fuente</div><div>Qué dice Sebastián</div><div>Texto en pantalla</div></div><div class="beat avoid"><div class="tc">0–3 s</div><div class="pl"><span class="src G">GRABAR</span><br>Destapa el fibrón</div><div class="dice">Gancho</div><div class="lee">¿CUÁNTO POR MES? HAGAMOS LA CUENTA</div></div><div class="beat avoid"><div class="tc">3–9 s</div><div class="pl"><span class="src G">GRABAR</span><br>Escribe en el block (cenital)</div><div class="dice">«Siete millones novecientos ochenta mil: ochenta invitados con todo incluido.»</div><div class="lee">$7.980.000 · TODO INCLUIDO</div></div><div class="beat avoid"><div class="tc">9–15 s</div><div class="pl"><span class="src G">GRABAR</span><br>Escribe la resta</div><div class="dice">«Menos quinientos mil de seña.»</div><div class="lee">− $500.000 DE SEÑA</div></div><div class="beat avoid"><div class="tc">15–21 s</div><div class="pl"><span class="src G">GRABAR</span><br>Escribe la división</div><div class="dice">«Te quedan <span class="var">N CUOTAS</span> cuotas de <span class="var">CUOTA EJEMPLO</span>. Y el precio no cambia.» <span class="validar">[VALIDAR]</span></div><div class="lee"><span class="var">N CUOTAS</span> CUOTAS DE <span class="var">CUOTA EJEMPLO</span></div></div><div class="beat avoid"><div class="tc">21–27 s</div><div class="pl"><span class="src G">GRABAR</span><br>A cámara, cierre</div><div class="dice">«Cuanto antes reservás, más meses tenés para pagarla. Escribime tu fecha y te hago tu cuenta.»</div><div class="lee">ESCRIBINOS TU FECHA →</div></div></div>
+  <div class="ad avoid">
+    <div class="row"><div>Texto principal</div><div class="txt">¿Cuánto pagás por mes si los 15 son en <span class="var">MES EJEMPLO</span> de 2027? 🧮
+
+$7.980.000 para 80 invitados, todo incluido
+− $500.000 de seña
+= <span class="var">N CUOTAS</span> cuotas de <span class="var">CUOTA EJEMPLO</span>
+
+Y el precio final queda congelado. Cuanto antes reservás, más meses tenés para pagarla.
+
+📍 Burzaco
+
+Escribinos tu fecha y te hacemos tu cuenta 👇</div></div>
+    <div class="row"><div>Título</div><div><b>Tu 15 en 2027, mes a mes</b></div></div>
+    <div class="row"><div>Descripción</div><div>Te hacemos la cuenta con tu fecha</div></div>
+    <div class="row"><div>Primera línea B</div><div>La cuenta que hacen todas las mamás antes de reservar los 15 🧮 <span class="mini">(reemplaza la primera línea cuando sale el gancho B)</span></div></div>
+    <div class="row"><div>Botón</div><div>Enviar mensaje de WhatsApp</div></div>
+  </div>
+  <div class="nota" style="margin-top:6px"><b>Nota.</b> Referencia, con una seña de $500.000 y saldo de $7.480.000: fiesta en septiembre 2027 → 8 cuotas de $935.000; en noviembre → 10 de $748.000; en diciembre → 11 de $680.000. No usamos «cuotas desde $400.000»: para llegar a ese valor hacen falta unos 19 meses (fiestas de mediados de 2028).</div>
+</section><section class="page"><div class="sec"><span class="n">D</span><h2>Datos a completar y validar</h2><span class="r">Antes de la jornada</span></div>
+    <p class="lead">Se completa una sola vez y el mismo valor va en el guion, el texto del anuncio y la respuesta de WhatsApp.</p>
+    <table class="tabla" style="table-layout:fixed"><colgroup><col style="width:52mm"><col><col style="width:16mm"><col style="width:50mm"></colgroup><tr><th>Dato</th><th>Qué es</th><th>Anuncio</th><th>Valor real</th></tr><tr><td><span class="var" style="white-space:normal">FRASE MAMÁ / 2 / 3</span></td><td>Frases textuales de madres del archivo (Javi las transcribe y marca)</td><td>05</td><td><div class="escribir" style="min-width:0;height:18px"></div></td></tr><tr><td><span class="var" style="white-space:normal">MES EJEMPLO · N CUOTAS · CUOTA EJEMPLO</span></td><td>Mes de ejemplo para la cuenta y su cuota real según el salón</td><td>06</td><td><div class="escribir" style="min-width:0;height:18px"></div></td></tr></table>
+    <div style="height:8px"></div>
+    <table class="tabla" style="table-layout:fixed"><colgroup><col style="width:52mm"><col><col style="width:44mm"></colgroup><tr><th>Pregunta</th><th>Por qué importa</th><th>Respuesta</th></tr><tr><td><b>¿«Desde $7.980.000» vale para cualquier fecha de 2027?</b></td><td>Sebastián lo pasó como ejemplo para abril y mayo de 2027. Si en otras fechas sale más, el anuncio dice «desde» y lo aclara el WhatsApp.</td><td><div class="escribir" style="min-width:0;height:18px"></div></td></tr><tr><td><b>¿Las cuotas también quedan fijas?</b></td><td>«Valor final congelado» cubre el total. Para decir «no se ajusta» (anuncio 02) tienen que quedar fijas también las cuotas.</td><td><div class="escribir" style="min-width:0;height:18px"></div></td></tr><tr><td><b>¿Cuántas cuotas como máximo para una fiesta 2027?</b></td><td>Se paga todo hasta 10 días antes del evento, así que una fiesta en noviembre 2027 tiene unas 10 cuotas. Los anuncios anteriores decían «hasta 24 cuotas fijas»: eso solo da para fiestas de fines de 2028. En esta campaña no lo usamos.</td><td><div class="escribir" style="min-width:0;height:18px"></div></td></tr><tr><td><b>Mes de ejemplo para el anuncio 06</b></td><td>Proponemos noviembre 2027: 10 cuotas de $748.000. Confirmar el valor exacto con el salón.</td><td><div class="escribir" style="min-width:0;height:18px"></div></td></tr><tr><td><b>Fechas 2027 ya tomadas</b></td><td>Solo para el gancho C del anuncio 03. Si no hay, ese gancho no se usa.</td><td><div class="escribir" style="min-width:0;height:18px"></div></td></tr></table>
+    <div class="sep"></div>
+    <div class="card" style="width:50%"><span class="lbl">Guiones aprobados por Trebelno</span><div style="height:14mm"></div><div class="escribir"></div><span class="mini">Nombre y fecha</span></div></section></body></html>

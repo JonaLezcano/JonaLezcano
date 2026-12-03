@@ -1,0 +1,70 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><title>Trebelno · Informe final</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap');
+@page { size: A4; margin: 14mm 14mm 16mm 14mm; }
+:root { --ink:#231518; --ink2:#5b4a4d; --muted:#8c6f72; --line:#ead6d8; --bordo:#7a0f1c; --rojo:#c4161c; --rosa:#f8e6e8; --panel:#fdf8f8; --ok:#2f6b4f; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Inter, sans-serif; color: var(--ink); font-size: 9.3pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; background:#fff; }
+.page { page-break-after: always; } .page:last-child { page-break-after: auto; }
+.cover { border-top: 6px solid var(--bordo); padding-top: 8mm; }
+.eyebrow { font-size: 7.4pt; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0; }
+h1 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 28pt; line-height: 1.05; margin: 3mm 0 2mm; color: var(--bordo); }
+.period { color: var(--ink2); margin: 0 0 5mm; }
+.lead { font-size: 12pt; line-height: 1.45; max-width: 160mm; margin: 0 0 6mm; }
+.lead b { color: var(--bordo); }
+.bad { color: var(--rojo); font-weight: 600; }
+.kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; margin-bottom: 7mm; }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 3.5mm; }
+.kpi h3 { font-size: 7.2pt; font-weight: 600; color: var(--muted); margin: 0; letter-spacing: .04em; text-transform: uppercase; }
+.kpi .v { font-family: Fraunces, Georgia, serif; font-size: 18pt; margin: 2mm 0 1mm; color: var(--ink); font-variant-numeric: tabular-nums; }
+.kpi p { margin: 0; font-size: 7.6pt; color: var(--ink2); }
+h2 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 14pt; color: var(--bordo); margin: 0 0 1mm; }
+.sub { color: var(--ink2); margin: 0 0 3mm; font-size: 8.6pt; }
+section { margin-bottom: 7mm; break-inside: avoid; }
+.charts { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 3.5mm; }
+.card h3 { font-size: 8.4pt; font-weight: 600; margin: 0 0 1.5mm; }
+.legend { font-size: 7.4pt; color: var(--ink2); margin-top: 1mm; display: flex; gap: 4mm; }
+.sw { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+svg .grid { stroke: #f0e4e5; stroke-width: 1; } svg .ax { fill: #7d6a6d; font-size: 9px; font-family: Inter, sans-serif; }
+svg .lbl { fill: var(--ink); font-size: 9px; font-family: Inter, sans-serif; font-weight: 600; }
+svg .bar-a { fill: #d9c3c6; } svg .bar-b { fill: var(--bordo); } svg .ref { stroke: #b09a9d; stroke-width: 1; }
+svg .refline { stroke: #cdb7ba; stroke-width: 2; } svg .line { stroke: var(--bordo); stroke-width: 2; }
+svg .dot { fill: var(--bordo); stroke: #fff; stroke-width: 1.5; } svg .dot-bad { fill: var(--rojo); stroke: #fff; stroke-width: 1.5; }
+table { width: 100%; border-collapse: collapse; font-size: 8.4pt; }
+th { text-align: left; font-size: 7.2pt; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; border-bottom: 1.5px solid var(--bordo); padding: 1.6mm 2mm; vertical-align: bottom; }
+td { padding: 1.6mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li { display: grid; grid-template-columns: 24mm 1fr; gap: 4mm; padding: 2.5mm 0; border-top: 1px solid var(--line); break-inside: avoid; }
+.timeline li:first-child { border-top: 0; }
+.date { font-weight: 600; color: var(--bordo); font-variant-numeric: tabular-nums; }
+.timeline h3 { font-size: 9.4pt; margin: 0 0 1mm; } .timeline p { margin: 0; color: var(--ink2); }
+.tag { font-size: 7pt; border: 1px solid var(--rojo); color: var(--rojo); border-radius: 99px; padding: 0 2mm; margin-left: 2mm; font-weight: 600; }
+.findings { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.find { background: var(--panel); border-left: 3px solid var(--bordo); padding: 3mm 3.5mm; border-radius: 0 4px 4px 0; }
+.find h3 { font-size: 9pt; margin: 0 0 1mm; } .find p { margin: 0; color: var(--ink2); } .find b { color: var(--ink); }
+ol.steps { margin: 0; padding-left: 5mm; } ol.steps li { margin-bottom: 2.5mm; } ol.steps strong { color: var(--bordo); }
+.cmpnote { display:grid; grid-template-columns: repeat(3,1fr); gap:3mm; margin-top:4mm; }
+.cmpnote .kpi .v { font-size: 15pt; }
+.ask { background: var(--rosa); border-radius: 4px; padding: 3.5mm 4mm; } .ask ul { margin: 0; padding-left: 5mm; } .ask li { margin-bottom: 1mm; }
+dl { display: grid; grid-template-columns: 38mm 1fr; gap: 1.5mm 4mm; margin: 0; font-size: 8.2pt; } dt { font-weight: 600; } dd { margin: 0; color: var(--ink2); }
+
+.cover-full { height: 262mm; display:flex; flex-direction:column; justify-content:space-between; border-top: 10px solid var(--bordo); padding-top: 14mm; }
+.cover-full h1 { font-size: 40pt; margin: 6mm 0 4mm; }
+.cover-full .big-lead { font-size: 14pt; color: var(--ink2); max-width: 150mm; }
+.cover-full .facts { display:grid; grid-template-columns: repeat(4,1fr); gap: 4mm; border-top: 1.5px solid var(--bordo); padding-top: 5mm; }
+.cover-full .facts b { display:block; font-size: 7pt; letter-spacing:.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 1mm; }
+.cover-full .facts span { font-family: Fraunces, Georgia, serif; font-size: 13pt; }
+.cover-full .parte { font-family: Fraunces, Georgia, serif; font-size: 90pt; color: var(--rosa); line-height: .9; margin: 0; }
+.indice2 { list-style:none; padding:0; margin: 0; } .indice2 li { display:grid; grid-template-columns: 22mm 1fr; padding: 2.4mm 0; border-top: 1px solid var(--line); font-size: 10.5pt; }
+.indice2 li b { color: var(--bordo); font-variant-numeric: tabular-nums; }
+.charts.one { grid-template-columns: 1fr; }
+</style></head><body>
+<div class="cover-full">
+  <div><p class="eyebrow">Trebelno Recepciones · Meta Ads · Parte 1</p>
+  <p class="parte">01</p>
+  <h1>Informe final<br>Agenda 2027</h1>
+  <p class="big-lead">Resultados de la campaña de mensajes a WhatsApp del 20 de noviembre al 3 de diciembre de 2026: qué se invirtió, qué se logró, cómo se compara con la campaña anterior y qué aprendimos para la próxima.</p></div>
+  <ul class="indice2"><li><b>Hoja 1</b>Resultados y evolución día a día</li><li><b>Hoja 2</b>Comparación con la campaña anterior</li><li><b>Hoja 3</b>Qué hicimos y lo que aprendimos</li><li><b>Hoja 4</b>Anuncios y ubicaciones</li><li><b>Hoja 5</b>Público, lo que sigue y lo que necesitamos del salón</li></ul>
+  <div class="facts"><div><b>Período</b><span>20/11 al 03/12</span></div><div><b>Días</b><span>14</span></div><div><b>Zona</b><span>Burzaco · 16 km</span></div><div><b>Preparado por</b><span>JFL IT</span></div></div>
+</div></body></html>
