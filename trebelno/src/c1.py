@@ -303,6 +303,7 @@ def doc03():
     </div>""")
     return documento("Trebelno · C1 · 03 Plan de edición", p1 + p1b + p2)
 
-for nombre, fn in [("c1_00", doc00), ("c1_01", doc01), ("c1_02", doc02), ("c1_03", doc03)]:
-    (AQUI / f"{nombre}.html").write_text(fn(), encoding="utf-8")
-    print("ok", nombre)
+if __name__ == "__main__":
+    for nombre, fn in [("c1_00", doc00), ("c1_01", doc01), ("c1_02", doc02), ("c1_03", doc03)]:
+        (AQUI / f"{nombre}.html").write_text(fn(), encoding="utf-8")
+        print("ok", nombre)
