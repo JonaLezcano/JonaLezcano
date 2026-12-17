@@ -1,0 +1,162 @@
+<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><title>Trebelno · Informe renovación de creativos</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap');
+@page { size: A4; margin: 14mm 14mm 16mm 14mm; }
+:root { --ink:#231518; --ink2:#5b4a4d; --muted:#8c6f72; --line:#ead6d8; --bordo:#7a0f1c; --rojo:#c4161c; --rosa:#f8e6e8; --panel:#fdf8f8; --ok:#2f6b4f; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: Inter, sans-serif; color: var(--ink); font-size: 9.3pt; line-height: 1.45; -webkit-print-color-adjust: exact; print-color-adjust: exact; background:#fff; }
+.page { page-break-after: always; } .page:last-child { page-break-after: auto; }
+.cover { border-top: 6px solid var(--bordo); padding-top: 8mm; }
+.eyebrow { font-size: 7.4pt; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0; }
+h1 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 28pt; line-height: 1.05; margin: 3mm 0 2mm; color: var(--bordo); }
+.period { color: var(--ink2); margin: 0 0 5mm; }
+.lead { font-size: 12pt; line-height: 1.45; max-width: 160mm; margin: 0 0 6mm; }
+.lead b { color: var(--bordo); }
+.bad { color: var(--rojo); font-weight: 600; }
+.kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; margin-bottom: 7mm; }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 3.5mm; }
+.kpi h3 { font-size: 7.2pt; font-weight: 600; color: var(--muted); margin: 0; letter-spacing: .04em; text-transform: uppercase; }
+.kpi .v { font-family: Fraunces, Georgia, serif; font-size: 18pt; margin: 2mm 0 1mm; color: var(--ink); font-variant-numeric: tabular-nums; }
+.kpi p { margin: 0; font-size: 7.6pt; color: var(--ink2); }
+h2 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 14pt; color: var(--bordo); margin: 0 0 1mm; }
+.sub { color: var(--ink2); margin: 0 0 3mm; font-size: 8.6pt; }
+section { margin-bottom: 7mm; break-inside: avoid; }
+.charts { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 3.5mm; }
+.card h3 { font-size: 8.4pt; font-weight: 600; margin: 0 0 1.5mm; }
+.legend { font-size: 7.4pt; color: var(--ink2); margin-top: 1mm; display: flex; gap: 4mm; }
+.sw { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; }
+svg .grid { stroke: #f0e4e5; stroke-width: 1; } svg .ax { fill: #7d6a6d; font-size: 9px; font-family: Inter, sans-serif; }
+svg .lbl { fill: var(--ink); font-size: 9px; font-family: Inter, sans-serif; font-weight: 600; }
+svg .bar-a { fill: #d9c3c6; } svg .bar-b { fill: var(--bordo); } svg .ref { stroke: #b09a9d; stroke-width: 1; }
+svg .refline { stroke: #cdb7ba; stroke-width: 2; } svg .line { stroke: var(--bordo); stroke-width: 2; }
+svg .dot { fill: var(--bordo); stroke: #fff; stroke-width: 1.5; } svg .dot-bad { fill: var(--rojo); stroke: #fff; stroke-width: 1.5; }
+table { width: 100%; border-collapse: collapse; font-size: 8.4pt; }
+th { text-align: left; font-size: 7.2pt; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; border-bottom: 1.5px solid var(--bordo); padding: 1.6mm 2mm; vertical-align: bottom; }
+td { padding: 1.6mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li { display: grid; grid-template-columns: 24mm 1fr; gap: 4mm; padding: 2.5mm 0; border-top: 1px solid var(--line); break-inside: avoid; }
+.timeline li:first-child { border-top: 0; }
+.date { font-weight: 600; color: var(--bordo); font-variant-numeric: tabular-nums; }
+.timeline h3 { font-size: 9.4pt; margin: 0 0 1mm; } .timeline p { margin: 0; color: var(--ink2); }
+.tag { font-size: 7pt; border: 1px solid var(--rojo); color: var(--rojo); border-radius: 99px; padding: 0 2mm; margin-left: 2mm; font-weight: 600; }
+.findings { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; }
+.find { background: var(--panel); border-left: 3px solid var(--bordo); padding: 3mm 3.5mm; border-radius: 0 4px 4px 0; }
+.find h3 { font-size: 9pt; margin: 0 0 1mm; } .find p { margin: 0; color: var(--ink2); } .find b { color: var(--ink); }
+ol.steps { margin: 0; padding-left: 5mm; } ol.steps li { margin-bottom: 2.5mm; } ol.steps strong { color: var(--bordo); }
+.cmpnote { display:grid; grid-template-columns: repeat(3,1fr); gap:3mm; margin-top:4mm; }
+.cmpnote .kpi .v { font-size: 15pt; }
+.ask { background: var(--rosa); border-radius: 4px; padding: 3.5mm 4mm; } .ask ul { margin: 0; padding-left: 5mm; } .ask li { margin-bottom: 1mm; }
+dl { display: grid; grid-template-columns: 38mm 1fr; gap: 1.5mm 4mm; margin: 0; font-size: 8.2pt; } dt { font-weight: 600; } dd { margin: 0; color: var(--ink2); }
+
+.win { display:grid; grid-template-columns: 1.15fr 1fr; gap: 5mm; align-items: stretch; margin-bottom: 5mm; }
+.win .hero { background: var(--bordo); color: #fff; border-radius: 4px; padding: 5mm 5.5mm; }
+.win .hero .eyebrow { color: #f1c9ce; }
+.win .hero h2 { color: #fff; font-size: 19pt; line-height: 1.1; margin: 2mm 0 3mm; }
+.win .hero p { margin: 0 0 2mm; color: #fbe9eb; font-size: 9.4pt; }
+.win .hero b { color: #fff; }
+.win .side { display:grid; grid-template-rows: 1fr 1fr; gap: 3mm; }
+.win .side .kpi .v { font-size: 16pt; }
+.ok { color: var(--ok); font-weight: 600; }
+.pill { display:inline-block; font-size: 7pt; font-weight: 600; border-radius: 99px; padding: 0 2mm; }
+.pill.on { background: #e3f0e8; color: var(--ok); } .pill.off { background: #f1e7e8; color: var(--muted); }
+tr.hl td { background: var(--rosa); font-weight: 600; }
+.note { font-size: 7.4pt; color: var(--muted); margin: 1.5mm 0 0; }
+td .note { display:block; margin:0.5mm 0 0; white-space: nowrap; }
+.page .kpis { margin-bottom: 5mm; } .page section { margin-bottom: 5mm; }
+td.nm { white-space: nowrap; }
+.findings .find p { font-size: 8.4pt; }
+</style></head><body>
+
+<div class="page cover">
+  <p class="eyebrow">Trebelno Recepciones · Meta Ads · Informe al 17/12/2026</p>
+  <h1>Videos nuevos: cómo vamos<br>y cuál es el ángulo ganador</h1>
+  <p class="period">Del 10 al 17 de diciembre de 2026 · Mensajes a WhatsApp · XV 2027 · Burzaco (9 km)</p>
+  <p class="lead">Desde el corte del 14/12, con los 3 mejores anuncios y $20.000 por día, la campaña trae <b>12,5 conversaciones por día</b> a <b>$1.387</b> cada una: <span class="ok">42% más barato</span> que en la prueba de los videos nuevos. El ángulo que mejor funciona es <b>la seña: «Con $500.000 reservás tu fecha»</b>.</p>
+  <div class="kpis">
+    <div class="kpi"><h3>Conversaciones</h3><div class="v">50</div><p>Del 14 al 17/12 por WhatsApp</p></div>
+    <div class="kpi"><h3>Costo por conversación</h3><div class="v">$1.387</div><p>En la prueba: $2.392</p></div>
+    <div class="kpi"><h3>Por día</h3><div class="v">12,5</div><p>Con $3.000/día eran 5,3</p></div>
+    <div class="kpi"><h3>Inversión</h3><div class="v">$69.374</div><p>Del 14 al 17/12</p></div>
+    <div class="kpi"><h3>Personas alcanzadas</h3><div class="v">10.679</div><p>Cada una lo vio 1,65 veces</p></div>
+  </div>
+  <section>
+    <h2>Día a día desde que subimos los videos</h2>
+    <p class="sub">En gris, la prueba con los 7 anuncios; en bordó, después del corte. * El 17/12 es parcial: los datos son de hoy.</p>
+    <div class="charts">
+      <div class="card"><h3>Conversaciones por día</h3><svg viewBox="0 0 520 175" width="100%" role="img" aria-label="Conversaciones por día"><line x1="28" x2="510" y1="149.0" y2="149.0" class="grid"/><text x="22" y="153.0" class="ax" text-anchor="end">0</text><line x1="28" x2="510" y1="117.2" y2="117.2" class="grid"/><text x="22" y="121.2" class="ax" text-anchor="end">5</text><line x1="28" x2="510" y1="85.5" y2="85.5" class="grid"/><text x="22" y="89.5" class="ax" text-anchor="end">10</text><line x1="28" x2="510" y1="53.8" y2="53.8" class="grid"/><text x="22" y="57.8" class="ax" text-anchor="end">15</text><line x1="28" x2="510" y1="22.0" y2="22.0" class="grid"/><text x="22" y="26.0" class="ax" text-anchor="end">20</text><rect x="39.4" y="123.6" width="37.4" height="25.4" rx="2" class="bar-a"/><text x="58.1" y="119.6" class="lbl" text-anchor="middle">4</text><text x="58.1" y="167" class="ax" text-anchor="middle">10/12</text><rect x="99.7" y="41.0" width="37.4" height="108.0" rx="2" class="bar-a"/><text x="118.4" y="37.0" class="lbl" text-anchor="middle">17</text><text x="118.4" y="167" class="ax" text-anchor="middle">11/12</text><rect x="159.9" y="104.5" width="37.4" height="44.5" rx="2" class="bar-a"/><text x="178.6" y="100.5" class="lbl" text-anchor="middle">7</text><text x="178.6" y="167" class="ax" text-anchor="middle">12/12</text><rect x="220.2" y="91.8" width="37.4" height="57.2" rx="2" class="bar-a"/><text x="238.9" y="87.8" class="lbl" text-anchor="middle">9</text><text x="238.9" y="167" class="ax" text-anchor="middle">13/12</text><rect x="280.4" y="47.4" width="37.4" height="101.6" rx="2" class="bar-b"/><text x="299.1" y="43.4" class="lbl" text-anchor="middle">16</text><text x="299.1" y="167" class="ax" text-anchor="middle">14/12</text><rect x="340.7" y="53.8" width="37.4" height="95.2" rx="2" class="bar-b"/><text x="359.4" y="49.8" class="lbl" text-anchor="middle">15</text><text x="359.4" y="167" class="ax" text-anchor="middle">15/12</text><rect x="400.9" y="66.5" width="37.4" height="82.5" rx="2" class="bar-b"/><text x="419.6" y="62.5" class="lbl" text-anchor="middle">13</text><text x="419.6" y="167" class="ax" text-anchor="middle">16/12</text><rect x="461.2" y="110.9" width="37.4" height="38.1" rx="2" class="bar-b"/><text x="479.9" y="106.9" class="lbl" text-anchor="middle">6</text><text x="479.9" y="167" class="ax" text-anchor="middle">17/12*</text><line x1="269.0" x2="269.0" y1="14" y2="149" class="ref" stroke-dasharray="4 3"/><text x="273.0" y="20" class="ax">Corte 14/12</text></svg></div>
+      <div class="card"><h3>Costo por conversación</h3><svg viewBox="0 0 520 175" width="100%" role="img" aria-label="Costo por conversación por día"><line x1="50" x2="510" y1="149.0" y2="149.0" class="grid"/><text x="44" y="153.0" class="ax" text-anchor="end">$0</text><line x1="50" x2="510" y1="112.7" y2="112.7" class="grid"/><text x="44" y="116.7" class="ax" text-anchor="end">$1.000</text><line x1="50" x2="510" y1="76.4" y2="76.4" class="grid"/><text x="44" y="80.4" class="ax" text-anchor="end">$2.000</text><line x1="50" x2="510" y1="40.1" y2="40.1" class="grid"/><text x="44" y="44.1" class="ax" text-anchor="end">$3.000</text><line x1="50" x2="510" y1="113.2" y2="113.2" class="refline"/><text x="54" y="126.2" class="ax">Agenda 2027 (20/11 al 03/12): $987</text><polyline fill="none" class="line" points="78.8,31.9 136.2,97.9 193.8,35.7 251.2,28.9 308.8,110.8 366.2,105.5 423.8,91.6 481.2,64.6"/><circle cx="78.8" cy="31.9" r="4" class="dot-bad"/><text x="78.8" y="23.9" class="ax" text-anchor="middle">$3.227</text><text x="78.8" y="167" class="ax" text-anchor="middle">10/12</text><circle cx="136.2" cy="97.9" r="4" class="dot-bad"/><text x="136.2" y="89.9" class="ax" text-anchor="middle">$1.409</text><text x="136.2" y="167" class="ax" text-anchor="middle">11/12</text><circle cx="193.8" cy="35.7" r="4" class="dot-bad"/><text x="193.8" y="27.7" class="ax" text-anchor="middle">$3.122</text><text x="193.8" y="167" class="ax" text-anchor="middle">12/12</text><circle cx="251.2" cy="28.9" r="4" class="dot-bad"/><text x="251.2" y="20.9" class="ax" text-anchor="middle">$3.310</text><text x="251.2" y="167" class="ax" text-anchor="middle">13/12</text><circle cx="308.8" cy="110.8" r="4" class="dot"/><text x="308.8" y="102.8" class="ax" text-anchor="middle">$1.054</text><text x="308.8" y="167" class="ax" text-anchor="middle">14/12</text><circle cx="366.2" cy="105.5" r="4" class="dot"/><text x="366.2" y="97.5" class="ax" text-anchor="middle">$1.199</text><text x="366.2" y="167" class="ax" text-anchor="middle">15/12</text><circle cx="423.8" cy="91.6" r="4" class="dot"/><text x="423.8" y="83.6" class="ax" text-anchor="middle">$1.582</text><text x="423.8" y="167" class="ax" text-anchor="middle">16/12</text><circle cx="481.2" cy="64.6" r="4" class="dot"/><text x="481.2" y="56.6" class="ax" text-anchor="middle">$2.327</text><text x="481.2" y="167" class="ax" text-anchor="middle">17/12*</text><line x1="280.0" x2="280.0" y1="14" y2="149" class="ref" stroke-dasharray="4 3"/><text x="284.0" y="20" class="ax">Corte 14/12</text></svg></div>
+    </div>
+  </section>
+  <section>
+    <h2>Las tres etapas de diciembre</h2>
+    <p class="sub">Mismo conjunto de anuncios y misma zona. Lo que cambió fue el presupuesto y la cantidad de videos.</p>
+    <table><thead><tr><th class="">Etapa</th><th class="n">Inversión</th><th class="n">Conv.</th><th class="n">Por día</th><th class="n">Costo por conv.</th><th class="n">CTR</th><th class="n">Alcance</th></tr></thead><tbody><tr class=""><td class=""><b>Antes de la renovación</b><span class="note">04 al 09/12 · $3.000/día · «Precio congelado»</span></td><td class="n">$18.886</td><td class="n">32</td><td class="n">5,3</td><td class="n">$590</td><td class="n">4,02%</td><td class="n">3.861</td></tr><tr class=""><td class=""><b>Prueba de los videos nuevos</b><span class="note">10 al 13/12 · $25.000/día · 7 anuncios</span></td><td class="n">$88.511</td><td class="n">37</td><td class="n">9,2</td><td class="n">$2.392</td><td class="n">2,15%</td><td class="n">14.975</td></tr><tr class="hl"><td class=""><b>Después del corte</b><span class="note">14 al 17/12* · $20.000/día · 3 anuncios</span></td><td class="n">$69.374</td><td class="n">50</td><td class="n">12,5</td><td class="n">$1.387</td><td class="n">2,00%</td><td class="n">10.679</td></tr></tbody></table>
+    <p class="note">* El 17/12 está incompleto. Las conversaciones son las que Meta registra como «conversación iniciada» en WhatsApp.</p>
+  </section>
+</div>
+
+<div class="page">
+  <div class="win">
+    <div class="hero">
+      <p class="eyebrow">Ángulo ganador</p>
+      <h2>«Con $500.000 reservás tu fecha»</h2>
+      <p>Desde el corte, cada conversación de este video sale <b>$1.109</b>: <b>27% menos</b> que «Precio congelado» ($1.524).</p>
+      <p>Trajo 18 conversaciones con menos de la mitad de la inversión del anterior ganador. La seña baja le muestra a la familia que puede empezar hoy sin juntar toda la plata.</p>
+    </div>
+    <div class="side">
+      <div class="kpi"><h3>«Precio congelado» sigue siendo el que más trae</h3><div class="v">41 conversaciones</div><p>Meta le da la mayor parte de la inversión porque tiene más historia. Es caro pero constante.</p></div>
+      <div class="kpi"><h3>El mensaje que funciona es la oferta</h3><div class="v">Precio + seña</div><p>Los 3 que quedaron hablan de plata: seña, precio congelado y qué incluye.</p></div>
+    </div>
+  </div>
+  <section>
+    <h2>Los 7 anuncios, del 10 al 17/12</h2>
+    <p class="sub">«Desde el corte» es el costo por conversación del 14 al 17/12, con la cantidad de conversaciones entre paréntesis.</p>
+    <table><thead><tr><th class="">Anuncio · ángulo</th><th class="n">Conv.</th><th class="n">Inversión</th><th class="n">Costo por conv.</th><th class="n">Desde el corte</th><th class="n">CTR</th><th class="">Estado</th></tr></thead><tbody><tr class="hl"><td class=""><b>Con $500.000 reservás tu fecha</b><span class="note">Seña baja</span></td><td class="n">31</td><td class="n">$46.814</td><td class="n">$1.510</td><td class="n">$1.109 <span class="note">(18)</span></td><td class="n">2,52%</td><td class=""><span class="pill on">Activo</span></td></tr><tr class=""><td class=""><b>Precio congelado</b><span class="note">Precio congelado</span></td><td class="n">41</td><td class="n">$82.568</td><td class="n">$2.014</td><td class="n">$1.524 <span class="note">(27)</span></td><td class="n">1,75%</td><td class=""><span class="pill on">Activo</span></td></tr><tr class=""><td class=""><b>Todo incluido</b><span class="note">Qué incluye</span></td><td class="n">11</td><td class="n">$20.239</td><td class="n">$1.840</td><td class="n">$1.632 <span class="note">(5)</span></td><td class="n">2,79%</td><td class=""><span class="pill on">Activo</span></td></tr><tr class=""><td class=""><b>Mamá + Sebastián</b><span class="note">Testimonio</span></td><td class="n">2</td><td class="n">$3.709</td><td class="n">$1.855</td><td class="n">—</td><td class="n">3,14%</td><td class=""><span class="pill off">Pausado 14/12</span></td></tr><tr class=""><td class=""><b>Todo aumenta, tu fiesta no</b><span class="note">Inflación</span></td><td class="n">1</td><td class="n">$2.915</td><td class="n">$2.915</td><td class="n">—</td><td class="n">0,91%</td><td class=""><span class="pill off">Pausado 14/12</span></td></tr><tr class=""><td class=""><b>Lo que dicen las madres</b><span class="note">Testimonio</span></td><td class="n">0</td><td class="n">$1.035</td><td class="n">—</td><td class="n">—</td><td class="n">4,89%</td><td class=""><span class="pill off">Pausado 14/12</span></td></tr><tr class=""><td class=""><b>¿Cuánto sale un 15 en 2027?</b><span class="note">Precio de entrada</span></td><td class="n">0</td><td class="n">$606</td><td class="n">—</td><td class="n">—</td><td class="n">1,38%</td><td class=""><span class="pill off">Pausado 14/12</span></td></tr></tbody></table>
+    <p class="note">El 14/12 dejamos prendidos los 3 anuncios con más conversaciones y pausamos el resto. El total del período es $157.885 invertidos y 86 conversaciones.</p>
+  </section>
+  <section>
+    <h2>Lo que aprendimos</h2>
+    <div class="findings">
+      <div class="find"><h3>Cortar funcionó</h3><p>Con 7 anuncios la conversación costaba $2.392. Con los 3 mejores bajó a <b>$1.387</b>, con menos presupuesto por día.</p></div>
+      <div class="find"><h3>Más presupuesto, más conversaciones, pero más caras</h3><p>Con $3.000 por día salían a $590, pero eran 5,3 por día. Hoy son <b>12,5 por día</b> (2,3 veces más). Meta primero llega a la gente más fácil; cada conversación extra cuesta más.</p></div>
+      <div class="find"><h3>Los testimonios no se llegaron a probar</h3><p>«Lo que dicen las madres» y «Mamá + Sebastián» tuvieron buen CTR (4,89% y 3,14%), pero Meta casi no les dio circulación: menos de $4.000 cada uno. No perdieron: no tuvieron chance.</p></div>
+      <div class="find"><h3>La gente todavía no se cansó</h3><p>Cada persona vio los anuncios <b>1,65 veces</b> en promedio desde el corte. Recién por encima de 3 empieza a cansarse y el costo sube, así que hay margen para seguir con estos videos.</p></div>
+    </div>
+  </section>
+</div>
+
+<div class="page">
+  <section>
+    <h2>Lo que sigue</h2>
+    <ol class="steps">
+      <li><strong>Darle más lugar a la seña.</strong> Sumar la segunda versión del video «Con $500.000 reservás tu fecha», que ya está editada y subida, para que ese ángulo reciba más inversión sin apagar «Precio congelado».</li>
+      <li><strong>Sostener $20.000 por día hasta el 22/12</strong> y volver a mirar. Para el 24 y 25/12 y el 31/12 y 1/1 conviene bajar: la gente no consulta salones en esos días y Meta cobra más caro.</li>
+      <li><strong>En enero, probar los testimonios por separado,</strong> con un presupuesto chico propio (alrededor de $4.000 por día), para que Meta tenga que mostrarlos.</li>
+      <li><strong>Medir lo que importa:</strong> cuántas de estas conversaciones terminan en visita al salón y en seña. Eso nos dice si el costo por conversación de hoy conviene.</li>
+    </ol>
+  </section>
+  <section>
+    <div class="ask">
+      <h2>Lo que necesitamos del salón</h2>
+      <ul>
+        <li><b>Cuántas de las 86 conversaciones del 10 al 17/12</b> se convirtieron en visita o en seña, aunque sea aproximado.</li>
+        <li><b>Confirmar la oferta:</b> los videos dicen «a partir de 70 invitados» por $7.980.000. Si es desde 80, hay que corregirlo.</li>
+        <li><b>Fechas de 2027 ya tomadas,</b> para no ofrecer en los anuncios fechas que no están disponibles.</li>
+        <li><b>Si la seña de $500.000 y las cuotas mensuales</b> siguen así después de las fiestas, para planificar enero.</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h2>Cómo leer este informe</h2>
+    <dl>
+      <dt>Conversación</dt><dd>Una persona que tocó el anuncio y le escribió al WhatsApp del salón.</dd>
+      <dt>Costo por conversación</dt><dd>Lo invertido dividido por la cantidad de conversaciones.</dd>
+      <dt>CTR</dt><dd>De cada 100 personas que ven el anuncio, cuántas lo tocan.</dd>
+      <dt>Personas alcanzadas</dt><dd>Personas distintas que vieron al menos un anuncio. La frecuencia es cuántas veces, en promedio, lo vio cada una.</dd>
+      <dt>Ángulo</dt><dd>La idea principal con la que el video convence: el precio, la seña, lo que incluye o lo que dicen otras familias.</dd>
+      <dt>Fuente</dt><dd>Administrador de anuncios de Meta, cuenta de Trebelno, datos leídos el 17/12/2026. Preparado por JFL IT.</dd>
+    </dl>
+  </section>
+</div>
+</body></html>
