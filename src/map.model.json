@@ -1,0 +1,1868 @@
+{
+ "className": "Folder",
+ "children": [
+  {
+   "name": "Suelo",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Piso",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       240,
+       2,
+       240
+      ],
+      "CFrame": [
+       0,
+       -1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.35294117647058826,
+       0.5490196078431373,
+       0.3137254901960784
+      ],
+      "Material": "Grass",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "CalleNS0",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       16,
+       0.2,
+       240
+      ],
+      "CFrame": [
+       -60,
+       0.1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.19607843137254902,
+       0.19607843137254902,
+       0.21568627450980393
+      ],
+      "Material": "Asphalt",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "CalleNS1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       16,
+       0.2,
+       240
+      ],
+      "CFrame": [
+       20,
+       0.1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.19607843137254902,
+       0.19607843137254902,
+       0.21568627450980393
+      ],
+      "Material": "Asphalt",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "CalleEO0",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       240,
+       0.2,
+       14
+      ],
+      "CFrame": [
+       0,
+       0.12,
+       -45,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.19607843137254902,
+       0.19607843137254902,
+       0.21568627450980393
+      ],
+      "Material": "Asphalt",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "CalleEO1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       240,
+       0.2,
+       14
+      ],
+      "CFrame": [
+       0,
+       0.12,
+       20,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.19607843137254902,
+       0.19607843137254902,
+       0.21568627450980393
+      ],
+      "Material": "Asphalt",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "CalleEO2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       240,
+       0.2,
+       14
+      ],
+      "CFrame": [
+       0,
+       0.12,
+       65,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.19607843137254902,
+       0.19607843137254902,
+       0.21568627450980393
+      ],
+      "Material": "Asphalt",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    }
+   ]
+  },
+  {
+   "name": "Bordes",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "BordeN",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       240,
+       20,
+       2
+      ],
+      "CFrame": [
+       0,
+       10,
+       -121,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.47058823529411764,
+       0.47058823529411764,
+       0.5098039215686274
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "BordeS",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       240,
+       20,
+       2
+      ],
+      "CFrame": [
+       0,
+       10,
+       121,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.47058823529411764,
+       0.47058823529411764,
+       0.5098039215686274
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "BordeE",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       20,
+       240
+      ],
+      "CFrame": [
+       121,
+       10,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.47058823529411764,
+       0.47058823529411764,
+       0.5098039215686274
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "BordeO",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       2,
+       20,
+       240
+      ],
+      "CFrame": [
+       -121,
+       10,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.47058823529411764,
+       0.47058823529411764,
+       0.5098039215686274
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Locales",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "LocalKiosco",
+     "className": "Folder",
+     "children": [
+      {
+       "name": "Fondo",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         26,
+         14,
+         1
+        ],
+        "CFrame": [
+         -30,
+         7,
+         30,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.8627450980392157,
+         0.47058823529411764,
+         0.23529411764705882
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Izq",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         1,
+         14,
+         20
+        ],
+        "CFrame": [
+         -43,
+         7,
+         40,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.8627450980392157,
+         0.47058823529411764,
+         0.23529411764705882
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Der",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         1,
+         14,
+         20
+        ],
+        "CFrame": [
+         -17,
+         7,
+         40,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.8627450980392157,
+         0.47058823529411764,
+         0.23529411764705882
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Techo",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         28,
+         1,
+         22
+        ],
+        "CFrame": [
+         -30,
+         14.5,
+         40,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.23529411764705882,
+         0.23529411764705882,
+         0.2549019607843137
+        ],
+        "Material": "SmoothPlastic",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Mostrador",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         10,
+         3,
+         2
+        ],
+        "CFrame": [
+         -30,
+         1.5,
+         36,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.43137254901960786,
+         0.27450980392156865,
+         0.1568627450980392
+        ],
+        "Material": "Wood",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      }
+     ]
+    },
+    {
+     "name": "LocalJoyeria",
+     "className": "Folder",
+     "children": [
+      {
+       "name": "Fondo",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         26,
+         14,
+         1
+        ],
+        "CFrame": [
+         60,
+         7,
+         -20,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.5490196078431373,
+         0.3137254901960784,
+         0.7058823529411765
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Izq",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         1,
+         14,
+         20
+        ],
+        "CFrame": [
+         47,
+         7,
+         -10,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.5490196078431373,
+         0.3137254901960784,
+         0.7058823529411765
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Der",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         1,
+         14,
+         20
+        ],
+        "CFrame": [
+         73,
+         7,
+         -10,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.5490196078431373,
+         0.3137254901960784,
+         0.7058823529411765
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Techo",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         28,
+         1,
+         22
+        ],
+        "CFrame": [
+         60,
+         14.5,
+         -10,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.23529411764705882,
+         0.23529411764705882,
+         0.2549019607843137
+        ],
+        "Material": "SmoothPlastic",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Mostrador",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         10,
+         3,
+         2
+        ],
+        "CFrame": [
+         60,
+         1.5,
+         -14,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.43137254901960786,
+         0.27450980392156865,
+         0.1568627450980392
+        ],
+        "Material": "Wood",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      }
+     ]
+    },
+    {
+     "name": "LocalBanco",
+     "className": "Folder",
+     "children": [
+      {
+       "name": "Fondo",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         26,
+         14,
+         1
+        ],
+        "CFrame": [
+         -20,
+         7,
+         -92,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.7843137254901961,
+         0.7843137254901961,
+         0.7450980392156863
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Izq",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         1,
+         14,
+         20
+        ],
+        "CFrame": [
+         -33,
+         7,
+         -82,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.7843137254901961,
+         0.7843137254901961,
+         0.7450980392156863
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Der",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         1,
+         14,
+         20
+        ],
+        "CFrame": [
+         -7,
+         7,
+         -82,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.7843137254901961,
+         0.7843137254901961,
+         0.7450980392156863
+        ],
+        "Material": "Brick",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Techo",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         28,
+         1,
+         22
+        ],
+        "CFrame": [
+         -20,
+         14.5,
+         -82,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.23529411764705882,
+         0.23529411764705882,
+         0.2549019607843137
+        ],
+        "Material": "SmoothPlastic",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      },
+      {
+       "name": "Mostrador",
+       "className": "Part",
+       "properties": {
+        "Anchored": true,
+        "Size": [
+         10,
+         3,
+         2
+        ],
+        "CFrame": [
+         -20,
+         1.5,
+         -86,
+         1,
+         0,
+         0,
+         0,
+         1,
+         0,
+         0,
+         0,
+         1
+        ],
+        "Color": [
+         0.43137254901960786,
+         0.27450980392156865,
+         0.1568627450980392
+        ],
+        "Material": "Wood",
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Edificios",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Edificio0",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       30,
+       26,
+       34
+      ],
+      "CFrame": [
+       -95,
+       13.0,
+       -85,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.35294117647058826,
+       0.35294117647058826,
+       0.47058823529411764
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       30,
+       18,
+       30
+      ],
+      "CFrame": [
+       -95,
+       9.0,
+       -12,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.4980392156862745,
+       0.4980392156862745,
+       0.615686274509804
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       30,
+       22,
+       22
+      ],
+      "CFrame": [
+       -95,
+       11.0,
+       42,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.6431372549019608,
+       0.6431372549019608,
+       0.7607843137254902
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       26,
+       30,
+       30
+      ],
+      "CFrame": [
+       -30,
+       15.0,
+       -15,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.3568627450980392,
+       0.3568627450980392,
+       0.4745098039215686
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       20,
+       12,
+       8
+      ],
+      "CFrame": [
+       -28,
+       6.0,
+       -62,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5019607843137255,
+       0.5019607843137255,
+       0.6196078431372549
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       24,
+       20,
+       30
+      ],
+      "CFrame": [
+       58,
+       10.0,
+       -82,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.6470588235294118,
+       0.6470588235294118,
+       0.7647058823529411
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       34,
+       24,
+       24
+      ],
+      "CFrame": [
+       62,
+       12.0,
+       42,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.3607843137254902,
+       0.3607843137254902,
+       0.47843137254901963
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio7",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       24,
+       34,
+       30
+      ],
+      "CFrame": [
+       98,
+       17.0,
+       -10,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5058823529411764,
+       0.5058823529411764,
+       0.6235294117647059
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio8",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       30,
+       16,
+       30
+      ],
+      "CFrame": [
+       -95,
+       8.0,
+       95,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.6509803921568628,
+       0.6509803921568628,
+       0.7686274509803922
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Edificio9",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       34,
+       20,
+       30
+      ],
+      "CFrame": [
+       90,
+       10.0,
+       95,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.36470588235294116,
+       0.36470588235294116,
+       0.4823529411764706
+      ],
+      "Material": "Concrete",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Caja0",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       4,
+       6
+      ],
+      "CFrame": [
+       5,
+       2,
+       40,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5882352941176471,
+       0.4117647058823529,
+       0.21568627450980393
+      ],
+      "Material": "WoodPlanks",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Caja1",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       4,
+       6
+      ],
+      "CFrame": [
+       38,
+       2,
+       5,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5882352941176471,
+       0.4117647058823529,
+       0.21568627450980393
+      ],
+      "Material": "WoodPlanks",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Caja2",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       4,
+       6
+      ],
+      "CFrame": [
+       -42,
+       2,
+       -30,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5882352941176471,
+       0.4117647058823529,
+       0.21568627450980393
+      ],
+      "Material": "WoodPlanks",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Caja3",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       4,
+       6
+      ],
+      "CFrame": [
+       5,
+       2,
+       -58,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5882352941176471,
+       0.4117647058823529,
+       0.21568627450980393
+      ],
+      "Material": "WoodPlanks",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Caja4",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       4,
+       6
+      ],
+      "CFrame": [
+       40,
+       2,
+       -30,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5882352941176471,
+       0.4117647058823529,
+       0.21568627450980393
+      ],
+      "Material": "WoodPlanks",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Caja5",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       4,
+       6
+      ],
+      "CFrame": [
+       -75,
+       2,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5882352941176471,
+       0.4117647058823529,
+       0.21568627450980393
+      ],
+      "Material": "WoodPlanks",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Caja6",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       4,
+       6
+      ],
+      "CFrame": [
+       35,
+       2,
+       52,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.5882352941176471,
+       0.4117647058823529,
+       0.21568627450980393
+      ],
+      "Material": "WoodPlanks",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Guarida",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "GuaridaPiso",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       40,
+       0.3,
+       28
+      ],
+      "CFrame": [
+       -20,
+       0.3,
+       96,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.1568627450980392,
+       0.7843137254901961,
+       0.35294117647058826
+      ],
+      "Material": "Neon",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "GuaridaFondo",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       40,
+       14,
+       1
+      ],
+      "CFrame": [
+       -20,
+       7,
+       111,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.27450980392156865,
+       0.19607843137254902,
+       0.1568627450980392
+      ],
+      "Material": "Wood",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Comisaria",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Comisaria",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       34,
+       18,
+       14
+      ],
+      "CFrame": [
+       95,
+       9,
+       -108,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       0.11764705882352941,
+       0.23529411764705882,
+       0.6274509803921569
+      ],
+      "Material": "Brick",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    },
+    {
+     "name": "Baliza",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       6,
+       2,
+       2
+      ],
+      "CFrame": [
+       95,
+       19,
+       -108,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       1.0,
+       0.1568627450980392,
+       0.1568627450980392
+      ],
+      "Material": "Neon",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Targets",
+   "className": "Folder",
+   "children": [
+    {
+     "name": "Kiosco",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       0.3,
+       6
+      ],
+      "CFrame": [
+       -30,
+       0.3,
+       42,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       1.0,
+       0.7843137254901961,
+       0.1568627450980392
+      ],
+      "Material": "Neon",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Joyeria",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       0.3,
+       6
+      ],
+      "CFrame": [
+       60,
+       0.3,
+       -8,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       1.0,
+       0.7843137254901961,
+       0.1568627450980392
+      ],
+      "Material": "Neon",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    },
+    {
+     "name": "Banco",
+     "className": "Part",
+     "properties": {
+      "Anchored": true,
+      "Size": [
+       8,
+       0.3,
+       6
+      ],
+      "CFrame": [
+       -20,
+       0.3,
+       -80,
+       1,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "Color": [
+       1.0,
+       0.7843137254901961,
+       0.1568627450980392
+      ],
+      "Material": "Neon",
+      "TopSurface": "Smooth",
+      "BottomSurface": "Smooth",
+      "CanCollide": false,
+      "CanQuery": false,
+      "CanTouch": false
+     }
+    }
+   ]
+  },
+  {
+   "name": "HideoutZone",
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "Size": [
+     40,
+     14,
+     28
+    ],
+    "CFrame": [
+     -20,
+     7,
+     96,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": [
+     0.1568627450980392,
+     0.7843137254901961,
+     0.35294117647058826
+    ],
+    "Material": "SmoothPlastic",
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Transparency": 1,
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false
+   }
+  },
+  {
+   "name": "PoliceSpawn",
+   "className": "Part",
+   "properties": {
+    "Anchored": true,
+    "Size": [
+     4,
+     0.3,
+     4
+    ],
+    "CFrame": [
+     78,
+     0.3,
+     -92,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": [
+     0.11764705882352941,
+     0.23529411764705882,
+     0.6274509803921569
+    ],
+    "Material": "SmoothPlastic",
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth",
+    "Transparency": 1,
+    "CanCollide": false,
+    "CanQuery": false,
+    "CanTouch": false
+   }
+  },
+  {
+   "name": "Inicio",
+   "className": "SpawnLocation",
+   "properties": {
+    "Anchored": true,
+    "Size": [
+     8,
+     1,
+     8
+    ],
+    "CFrame": [
+     -20,
+     0.5,
+     100,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "Color": [
+     0.1568627450980392,
+     0.7843137254901961,
+     0.35294117647058826
+    ],
+    "Material": "SmoothPlastic",
+    "TopSurface": "Smooth",
+    "BottomSurface": "Smooth"
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "GolpeYFuga",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": { "$path": "src/shared" },
+      "Remotes": {
+        "$className": "Folder",
+        "Notify": { "$className": "RemoteEvent" },
+        "BuyUpgrade": { "$className": "RemoteEvent" }
+      }
+    },
+    "ServerScriptService": { "Server": { "$path": "src/server" } },
+    "StarterPlayer": { "StarterPlayerScripts": { "Client": { "$path": "src/client" } } },
+    "Workspace": { "Map": { "$path": "src/map.model.json" } },
+    "Lighting": { "$properties": { "TimeOfDay": "17:30:00", "Brightness": 2 } }
+  }
+}
