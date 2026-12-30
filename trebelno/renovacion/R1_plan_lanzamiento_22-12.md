@@ -75,3 +75,21 @@ Promesas nuevas en pantalla, a confirmar con Sebastián: hasta 24 cuotas si los 
 - Un anuncio de B con $6.000 gastados y 0 conversaciones se pausa antes.
 - Si los nuevos le ganan al C3 A, se pausa el C3 A.
 - Los ganchos B de 13 y 14 entran a los 7 días o si el costo sube 30%.
+
+## Decisión tomada (30/12)
+
+Días de decisión 23, 26, 27, 28 y 29/12:
+
+| Anuncio | Gasto | Conv. | Costo |
+|---|---|---|---|
+| 13 ¿De verdad con $500.000 reservo? | $7.918 | 6 | $1.320 |
+| 09 C3 A Con $500.000 reservás tu fecha | $7.459 | 5 | $1.492 |
+| 00 Precio congelado | $52.604 | 22 | $2.391 |
+| 14 Reservá hoy, pagala en más meses | $34.341 | 13 | $2.642 |
+| 15 ¿Cuánto necesitás para reservar? | $3.581 | 0 | - |
+
+- Se pausan 14 y 15 (el 14 trajo 1 conversación con $10.220 el 28 y 29/12).
+- El 13 cumple la regla para pasar a A, pero **no se duplicó**: en A, Precio congelado se lleva casi todo el gasto. Queda solo en B con los $8.000/día.
+- El 09 no se pausa: la diferencia con el 13 es de 6 contra 5 conversaciones y sale más barato que el Control.
+- Ganchos B: no hay videos nuevos en Drive.
+- Control el 2/1: si el 13 sale más caro que Precio congelado con el presupuesto completo, se pausa.
