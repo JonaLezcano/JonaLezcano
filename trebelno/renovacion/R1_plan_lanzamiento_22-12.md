@@ -93,3 +93,11 @@ Días de decisión 23, 26, 27, 28 y 29/12:
 - El 09 no se pausa: la diferencia con el 13 es de 6 contra 5 conversaciones y sale más barato que el Control.
 - Ganchos B: no hay videos nuevos en Drive.
 - Control el 2/1: si el 13 sale más caro que Precio congelado con el presupuesto completo, se pausa.
+
+## Revisión del 2/1/2027
+
+Con el presupuesto completo del conjunto B (30/12 al 1/1), el 13 trajo 6 conversaciones con $21.738 ($3.623 cada una). Precio congelado, los mismos días: 14 con $19.006 ($1.358).
+
+- Se pausa el 13 por la regla del 30/12. El conjunto B queda sin anuncios activos y no gasta.
+- El conjunto A vuelve a $12.000/día (00 Precio congelado + 09 Con $500.000 reservás tu fecha).
+- Pendiente de Jona: pasar al A los $8.000 del B ($20.000/día).
